@@ -1,0 +1,2102 @@
+[
+    {
+        "id":  "masc_01",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-11%",
+        "pitch":  "-13Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.89,
+                    "drive":  0.025,
+                    "echo_delay_ms":  33,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_02",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-4%",
+        "pitch":  "-8Hz",
+        "dsp":  {
+                    "pitch_ratio":  1,
+                    "drive":  0.05,
+                    "echo_delay_ms":  46,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_03",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+3%",
+        "pitch":  "-3Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.11,
+                    "drive":  0.075,
+                    "echo_delay_ms":  59,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_04",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+10%",
+        "pitch":  "+2Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.8,
+                    "drive":  0.1,
+                    "echo_delay_ms":  72,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_05",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+17%",
+        "pitch":  "+7Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.91,
+                    "drive":  0.125,
+                    "echo_delay_ms":  85,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_06",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-14%",
+        "pitch":  "+12Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.02,
+                    "drive":  0,
+                    "echo_delay_ms":  28,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_07",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-7%",
+        "pitch":  "+17Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.025,
+                    "echo_delay_ms":  41,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_08",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "0%",
+        "pitch":  "-14Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.82,
+                    "drive":  0.05,
+                    "echo_delay_ms":  54,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_09",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+7%",
+        "pitch":  "-9Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.93,
+                    "drive":  0.075,
+                    "echo_delay_ms":  67,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_10",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+14%",
+        "pitch":  "-4Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.04,
+                    "drive":  0.1,
+                    "echo_delay_ms":  80,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_11",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-17%",
+        "pitch":  "+1Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.15,
+                    "drive":  0.125,
+                    "echo_delay_ms":  23,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_12",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-10%",
+        "pitch":  "+6Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.84,
+                    "drive":  0,
+                    "echo_delay_ms":  36,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_13",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-3%",
+        "pitch":  "+11Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.95,
+                    "drive":  0.025,
+                    "echo_delay_ms":  49,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_14",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+4%",
+        "pitch":  "+16Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.06,
+                    "drive":  0.05,
+                    "echo_delay_ms":  62,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_15",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+11%",
+        "pitch":  "-15Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.17,
+                    "drive":  0.075,
+                    "echo_delay_ms":  75,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_16",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+18%",
+        "pitch":  "-10Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.86,
+                    "drive":  0.1,
+                    "echo_delay_ms":  88,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_17",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-13%",
+        "pitch":  "-5Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.97,
+                    "drive":  0.125,
+                    "echo_delay_ms":  31,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_18",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-6%",
+        "pitch":  "0Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.08,
+                    "drive":  0,
+                    "echo_delay_ms":  44,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_19",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+1%",
+        "pitch":  "+5Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.19,
+                    "drive":  0.025,
+                    "echo_delay_ms":  57,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_20",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+8%",
+        "pitch":  "+10Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.88,
+                    "drive":  0.05,
+                    "echo_delay_ms":  70,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_21",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+15%",
+        "pitch":  "+15Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.99,
+                    "drive":  0.075,
+                    "echo_delay_ms":  83,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_22",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-16%",
+        "pitch":  "-16Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.1,
+                    "drive":  0.1,
+                    "echo_delay_ms":  26,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_23",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-9%",
+        "pitch":  "-11Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.125,
+                    "echo_delay_ms":  39,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_24",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-2%",
+        "pitch":  "-6Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.9,
+                    "drive":  0,
+                    "echo_delay_ms":  52,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_25",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+5%",
+        "pitch":  "-1Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.01,
+                    "drive":  0.025,
+                    "echo_delay_ms":  65,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_26",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+12%",
+        "pitch":  "+4Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.12,
+                    "drive":  0.05,
+                    "echo_delay_ms":  78,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_27",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+19%",
+        "pitch":  "+9Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.81,
+                    "drive":  0.075,
+                    "echo_delay_ms":  21,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_28",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-12%",
+        "pitch":  "+14Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.92,
+                    "drive":  0.1,
+                    "echo_delay_ms":  34,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_29",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-5%",
+        "pitch":  "-17Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.03,
+                    "drive":  0.125,
+                    "echo_delay_ms":  47,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_30",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+2%",
+        "pitch":  "-12Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.14,
+                    "drive":  0,
+                    "echo_delay_ms":  60,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_31",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+9%",
+        "pitch":  "-7Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.83,
+                    "drive":  0.025,
+                    "echo_delay_ms":  73,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_32",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+16%",
+        "pitch":  "-2Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.94,
+                    "drive":  0.05,
+                    "echo_delay_ms":  86,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_33",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-15%",
+        "pitch":  "+3Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.05,
+                    "drive":  0.075,
+                    "echo_delay_ms":  29,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_34",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-8%",
+        "pitch":  "+8Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.16,
+                    "drive":  0.1,
+                    "echo_delay_ms":  42,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_35",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-1%",
+        "pitch":  "+13Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.85,
+                    "drive":  0.125,
+                    "echo_delay_ms":  55,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_36",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+6%",
+        "pitch":  "-18Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0,
+                    "echo_delay_ms":  68,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_37",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+13%",
+        "pitch":  "-13Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.07,
+                    "drive":  0.025,
+                    "echo_delay_ms":  81,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_38",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-18%",
+        "pitch":  "-8Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.18,
+                    "drive":  0.05,
+                    "echo_delay_ms":  24,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_39",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-11%",
+        "pitch":  "-3Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.87,
+                    "drive":  0.075,
+                    "echo_delay_ms":  37,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_40",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-4%",
+        "pitch":  "+2Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.98,
+                    "drive":  0.1,
+                    "echo_delay_ms":  50,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_41",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+3%",
+        "pitch":  "+7Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.09,
+                    "drive":  0.125,
+                    "echo_delay_ms":  63,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_42",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+10%",
+        "pitch":  "+12Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.78,
+                    "drive":  0,
+                    "echo_delay_ms":  76,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_43",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+17%",
+        "pitch":  "+17Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.89,
+                    "drive":  0.025,
+                    "echo_delay_ms":  89,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_44",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-14%",
+        "pitch":  "-14Hz",
+        "dsp":  {
+                    "pitch_ratio":  1,
+                    "drive":  0.05,
+                    "echo_delay_ms":  32,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_45",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-7%",
+        "pitch":  "-9Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.11,
+                    "drive":  0.075,
+                    "echo_delay_ms":  45,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_46",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "0%",
+        "pitch":  "-4Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.8,
+                    "drive":  0.1,
+                    "echo_delay_ms":  58,
+                    "echo_mix":  0.07,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_47",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+7%",
+        "pitch":  "+1Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.91,
+                    "drive":  0.125,
+                    "echo_delay_ms":  71,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_48",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+14%",
+        "pitch":  "+6Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.02,
+                    "drive":  0,
+                    "echo_delay_ms":  84,
+                    "echo_mix":  0.13,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_49",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-17%",
+        "pitch":  "+11Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.025,
+                    "echo_delay_ms":  27,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "masc_50",
+        "category":  "masculina",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-10%",
+        "pitch":  "+16Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.82,
+                    "drive":  0.05,
+                    "echo_delay_ms":  40,
+                    "echo_mix":  0.04,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_01",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-6%",
+        "pitch":  "-5Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.97,
+                    "drive":  0.02,
+                    "echo_delay_ms":  29,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_02",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+3%",
+        "pitch":  "+2Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.06,
+                    "drive":  0.04,
+                    "echo_delay_ms":  40,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_03",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+12%",
+        "pitch":  "+9Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.15,
+                    "drive":  0.06,
+                    "echo_delay_ms":  51,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_04",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-13%",
+        "pitch":  "+16Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.24,
+                    "drive":  0.08,
+                    "echo_delay_ms":  62,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_05",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-4%",
+        "pitch":  "-7Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.95,
+                    "drive":  0,
+                    "echo_delay_ms":  73,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_06",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+5%",
+        "pitch":  "0Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.04,
+                    "drive":  0.02,
+                    "echo_delay_ms":  19,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_07",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+14%",
+        "pitch":  "+7Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.04,
+                    "echo_delay_ms":  30,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_08",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-11%",
+        "pitch":  "+14Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.22,
+                    "drive":  0.06,
+                    "echo_delay_ms":  41,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_09",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-2%",
+        "pitch":  "-9Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.93,
+                    "drive":  0.08,
+                    "echo_delay_ms":  52,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_10",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+7%",
+        "pitch":  "-2Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.02,
+                    "drive":  0,
+                    "echo_delay_ms":  63,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_11",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+16%",
+        "pitch":  "+5Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.11,
+                    "drive":  0.02,
+                    "echo_delay_ms":  74,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_12",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-9%",
+        "pitch":  "+12Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.2,
+                    "drive":  0.04,
+                    "echo_delay_ms":  20,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_13",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "0%",
+        "pitch":  "-11Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.91,
+                    "drive":  0.06,
+                    "echo_delay_ms":  31,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_14",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+9%",
+        "pitch":  "-4Hz",
+        "dsp":  {
+                    "pitch_ratio":  1,
+                    "drive":  0.08,
+                    "echo_delay_ms":  42,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_15",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+18%",
+        "pitch":  "+3Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.09,
+                    "drive":  0,
+                    "echo_delay_ms":  53,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_16",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-7%",
+        "pitch":  "+10Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.18,
+                    "drive":  0.02,
+                    "echo_delay_ms":  64,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_17",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+2%",
+        "pitch":  "+17Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.89,
+                    "drive":  0.04,
+                    "echo_delay_ms":  75,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_18",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+11%",
+        "pitch":  "-6Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.98,
+                    "drive":  0.06,
+                    "echo_delay_ms":  21,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_19",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-14%",
+        "pitch":  "+1Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.07,
+                    "drive":  0.08,
+                    "echo_delay_ms":  32,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_20",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-5%",
+        "pitch":  "+8Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.16,
+                    "drive":  0,
+                    "echo_delay_ms":  43,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_21",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+4%",
+        "pitch":  "+15Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.25,
+                    "drive":  0.02,
+                    "echo_delay_ms":  54,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_22",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+13%",
+        "pitch":  "-8Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.04,
+                    "echo_delay_ms":  65,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_23",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-12%",
+        "pitch":  "-1Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.05,
+                    "drive":  0.06,
+                    "echo_delay_ms":  76,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_24",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-3%",
+        "pitch":  "+6Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.14,
+                    "drive":  0.08,
+                    "echo_delay_ms":  22,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_25",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+6%",
+        "pitch":  "+13Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.23,
+                    "drive":  0,
+                    "echo_delay_ms":  33,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_26",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+15%",
+        "pitch":  "-10Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.94,
+                    "drive":  0.02,
+                    "echo_delay_ms":  44,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_27",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-10%",
+        "pitch":  "-3Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.03,
+                    "drive":  0.04,
+                    "echo_delay_ms":  55,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_28",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-1%",
+        "pitch":  "+4Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.12,
+                    "drive":  0.06,
+                    "echo_delay_ms":  66,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_29",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+8%",
+        "pitch":  "+11Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.21,
+                    "drive":  0.08,
+                    "echo_delay_ms":  77,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_30",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+17%",
+        "pitch":  "-12Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.92,
+                    "drive":  0,
+                    "echo_delay_ms":  23,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_31",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-8%",
+        "pitch":  "-5Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.01,
+                    "drive":  0.02,
+                    "echo_delay_ms":  34,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_32",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+1%",
+        "pitch":  "+2Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.1,
+                    "drive":  0.04,
+                    "echo_delay_ms":  45,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_33",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+10%",
+        "pitch":  "+9Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.19,
+                    "drive":  0.06,
+                    "echo_delay_ms":  56,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_34",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-15%",
+        "pitch":  "+16Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.9,
+                    "drive":  0.08,
+                    "echo_delay_ms":  67,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_35",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-6%",
+        "pitch":  "-7Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.99,
+                    "drive":  0,
+                    "echo_delay_ms":  78,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_36",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+3%",
+        "pitch":  "0Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.08,
+                    "drive":  0.02,
+                    "echo_delay_ms":  24,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_37",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+12%",
+        "pitch":  "+7Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.17,
+                    "drive":  0.04,
+                    "echo_delay_ms":  35,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_38",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-13%",
+        "pitch":  "+14Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.88,
+                    "drive":  0.06,
+                    "echo_delay_ms":  46,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_39",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-4%",
+        "pitch":  "-9Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.97,
+                    "drive":  0.08,
+                    "echo_delay_ms":  57,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_40",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+5%",
+        "pitch":  "-2Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.06,
+                    "drive":  0,
+                    "echo_delay_ms":  68,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_41",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+14%",
+        "pitch":  "+5Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.15,
+                    "drive":  0.02,
+                    "echo_delay_ms":  79,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_42",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-11%",
+        "pitch":  "+12Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.24,
+                    "drive":  0.04,
+                    "echo_delay_ms":  25,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_43",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-2%",
+        "pitch":  "-11Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.95,
+                    "drive":  0.06,
+                    "echo_delay_ms":  36,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_44",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+7%",
+        "pitch":  "-4Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.04,
+                    "drive":  0.08,
+                    "echo_delay_ms":  47,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_45",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+16%",
+        "pitch":  "+3Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0,
+                    "echo_delay_ms":  58,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_46",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-9%",
+        "pitch":  "+10Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.22,
+                    "drive":  0.02,
+                    "echo_delay_ms":  69,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_47",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "0%",
+        "pitch":  "+17Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.93,
+                    "drive":  0.04,
+                    "echo_delay_ms":  80,
+                    "echo_mix":  0.12,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_48",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+9%",
+        "pitch":  "-6Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.02,
+                    "drive":  0.06,
+                    "echo_delay_ms":  26,
+                    "echo_mix":  0.03,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_49",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+18%",
+        "pitch":  "+1Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.11,
+                    "drive":  0.08,
+                    "echo_delay_ms":  37,
+                    "echo_mix":  0.06,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "fem_50",
+        "category":  "feminina",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-7%",
+        "pitch":  "+8Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.2,
+                    "drive":  0,
+                    "echo_delay_ms":  48,
+                    "echo_mix":  0.09,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_01",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-14%",
+        "pitch":  "-11Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.11,
+                    "echo_delay_ms":  59,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_02",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-3%",
+        "pitch":  "+2Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.17,
+                    "echo_delay_ms":  78,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_03",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+8%",
+        "pitch":  "+15Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.23,
+                    "echo_delay_ms":  97,
+                    "echo_mix":  0.28,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_04",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+19%",
+        "pitch":  "-20Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.29,
+                    "echo_delay_ms":  116,
+                    "echo_mix":  0.34,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_05",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-20%",
+        "pitch":  "-7Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.35,
+                    "echo_delay_ms":  135,
+                    "echo_mix":  0.4,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_06",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-9%",
+        "pitch":  "+6Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.41,
+                    "echo_delay_ms":  154,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_07",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+2%",
+        "pitch":  "+19Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.47,
+                    "echo_delay_ms":  173,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_08",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+13%",
+        "pitch":  "-16Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.05,
+                    "echo_delay_ms":  52,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_09",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+24%",
+        "pitch":  "-3Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.11,
+                    "echo_delay_ms":  71,
+                    "echo_mix":  0.28,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_10",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-15%",
+        "pitch":  "+10Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.17,
+                    "echo_delay_ms":  90,
+                    "echo_mix":  0.34,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_11",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-4%",
+        "pitch":  "+23Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.23,
+                    "echo_delay_ms":  109,
+                    "echo_mix":  0.4,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_12",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+7%",
+        "pitch":  "-12Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.29,
+                    "echo_delay_ms":  128,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_13",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+18%",
+        "pitch":  "+1Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.35,
+                    "echo_delay_ms":  147,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_14",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-21%",
+        "pitch":  "+14Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.41,
+                    "echo_delay_ms":  166,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_15",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-10%",
+        "pitch":  "-21Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.47,
+                    "echo_delay_ms":  45,
+                    "echo_mix":  0.28,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_16",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+1%",
+        "pitch":  "-8Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.05,
+                    "echo_delay_ms":  64,
+                    "echo_mix":  0.34,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_17",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+12%",
+        "pitch":  "+5Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.11,
+                    "echo_delay_ms":  83,
+                    "echo_mix":  0.4,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_18",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+23%",
+        "pitch":  "+18Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.17,
+                    "echo_delay_ms":  102,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_19",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-16%",
+        "pitch":  "-17Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.23,
+                    "echo_delay_ms":  121,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_20",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-5%",
+        "pitch":  "-4Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.29,
+                    "echo_delay_ms":  140,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_21",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+6%",
+        "pitch":  "+9Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.35,
+                    "echo_delay_ms":  159,
+                    "echo_mix":  0.28,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_22",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+17%",
+        "pitch":  "+22Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.41,
+                    "echo_delay_ms":  178,
+                    "echo_mix":  0.34,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_23",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-22%",
+        "pitch":  "-13Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.47,
+                    "echo_delay_ms":  57,
+                    "echo_mix":  0.4,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_24",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-11%",
+        "pitch":  "0Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.05,
+                    "echo_delay_ms":  76,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_25",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "0%",
+        "pitch":  "+13Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.11,
+                    "echo_delay_ms":  95,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_26",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+11%",
+        "pitch":  "-22Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.17,
+                    "echo_delay_ms":  114,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_27",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+22%",
+        "pitch":  "-9Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.23,
+                    "echo_delay_ms":  133,
+                    "echo_mix":  0.28,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_28",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-17%",
+        "pitch":  "+4Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.29,
+                    "echo_delay_ms":  152,
+                    "echo_mix":  0.34,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_29",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-6%",
+        "pitch":  "+17Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.35,
+                    "echo_delay_ms":  171,
+                    "echo_mix":  0.4,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_30",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+5%",
+        "pitch":  "-18Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.41,
+                    "echo_delay_ms":  50,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_31",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+16%",
+        "pitch":  "-5Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.47,
+                    "echo_delay_ms":  69,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_32",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-23%",
+        "pitch":  "+8Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.05,
+                    "echo_delay_ms":  88,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_33",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-12%",
+        "pitch":  "+21Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.11,
+                    "echo_delay_ms":  107,
+                    "echo_mix":  0.28,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_34",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-1%",
+        "pitch":  "-14Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.17,
+                    "echo_delay_ms":  126,
+                    "echo_mix":  0.34,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_35",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+10%",
+        "pitch":  "-1Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.23,
+                    "echo_delay_ms":  145,
+                    "echo_mix":  0.4,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_36",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+21%",
+        "pitch":  "+12Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.29,
+                    "echo_delay_ms":  164,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_37",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-18%",
+        "pitch":  "-23Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.35,
+                    "echo_delay_ms":  43,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_38",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-7%",
+        "pitch":  "-10Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.41,
+                    "echo_delay_ms":  62,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_39",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+4%",
+        "pitch":  "+3Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.47,
+                    "echo_delay_ms":  81,
+                    "echo_mix":  0.28,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_40",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+15%",
+        "pitch":  "+16Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.05,
+                    "echo_delay_ms":  100,
+                    "echo_mix":  0.34,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_41",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-24%",
+        "pitch":  "-19Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.11,
+                    "echo_delay_ms":  119,
+                    "echo_mix":  0.4,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_42",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "-13%",
+        "pitch":  "-6Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.17,
+                    "echo_delay_ms":  138,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_43",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-2%",
+        "pitch":  "+7Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.23,
+                    "echo_delay_ms":  157,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_44",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "+9%",
+        "pitch":  "+20Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.29,
+                    "echo_delay_ms":  176,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_45",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+20%",
+        "pitch":  "-15Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.35,
+                    "echo_delay_ms":  55,
+                    "echo_mix":  0.28,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_46",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "-19%",
+        "pitch":  "-2Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.79,
+                    "drive":  0.41,
+                    "echo_delay_ms":  74,
+                    "echo_mix":  0.34,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_47",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-8%",
+        "pitch":  "+11Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.96,
+                    "drive":  0.47,
+                    "echo_delay_ms":  93,
+                    "echo_mix":  0.4,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_48",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-AntonioNeural",
+        "rate":  "+3%",
+        "pitch":  "-24Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.13,
+                    "drive":  0.05,
+                    "echo_delay_ms":  112,
+                    "echo_mix":  0.1,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_49",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-FranciscaNeural",
+        "rate":  "+14%",
+        "pitch":  "-11Hz",
+        "dsp":  {
+                    "pitch_ratio":  1.3,
+                    "drive":  0.11,
+                    "echo_delay_ms":  131,
+                    "echo_mix":  0.16,
+                    "gain":  1
+                }
+    },
+    {
+        "id":  "div_50",
+        "category":  "diversa",
+        "edge_voice":  "pt-BR-ThalitaMultilingualNeural",
+        "rate":  "-25%",
+        "pitch":  "+2Hz",
+        "dsp":  {
+                    "pitch_ratio":  0.62,
+                    "drive":  0.17,
+                    "echo_delay_ms":  150,
+                    "echo_mix":  0.22,
+                    "gain":  1
+                }
+    }
+]

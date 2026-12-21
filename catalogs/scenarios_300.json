@@ -1,0 +1,6902 @@
+[
+    {
+        "id":  "scene_001",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        23,
+                        33,
+                        61
+                    ],
+        "sky_bottom":  [
+                           109,
+                           96,
+                           114
+                       ],
+        "ground_color":  [
+                             46,
+                             51,
+                             65
+                         ]
+    },
+    {
+        "id":  "scene_002",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        36,
+                        50,
+                        84
+                    ],
+        "sky_bottom":  [
+                           138,
+                           127,
+                           133
+                       ],
+        "ground_color":  [
+                             57,
+                             64,
+                             82
+                         ]
+    },
+    {
+        "id":  "scene_003",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        49,
+                        67,
+                        107
+                    ],
+        "sky_bottom":  [
+                           167,
+                           158,
+                           152
+                       ],
+        "ground_color":  [
+                             68,
+                             77,
+                             99
+                         ]
+    },
+    {
+        "id":  "scene_004",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        62,
+                        84,
+                        130
+                    ],
+        "sky_bottom":  [
+                           196,
+                           189,
+                           171
+                       ],
+        "ground_color":  [
+                             79,
+                             90,
+                             116
+                         ]
+    },
+    {
+        "id":  "scene_005",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        75,
+                        101,
+                        153
+                    ],
+        "sky_bottom":  [
+                           225,
+                           0,
+                           190
+                       ],
+        "ground_color":  [
+                             90,
+                             103,
+                             3
+                         ]
+    },
+    {
+        "id":  "scene_006",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        88,
+                        118,
+                        176
+                    ],
+        "sky_bottom":  [
+                           254,
+                           31,
+                           209
+                       ],
+        "ground_color":  [
+                             101,
+                             116,
+                             20
+                         ]
+    },
+    {
+        "id":  "scene_007",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        101,
+                        15,
+                        19
+                    ],
+        "sky_bottom":  [
+                           28,
+                           62,
+                           228
+                       ],
+        "ground_color":  [
+                             112,
+                             129,
+                             37
+                         ]
+    },
+    {
+        "id":  "scene_008",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        4,
+                        32,
+                        42
+                    ],
+        "sky_bottom":  [
+                           57,
+                           93,
+                           12
+                       ],
+        "ground_color":  [
+                             123,
+                             12,
+                             54
+                         ]
+    },
+    {
+        "id":  "scene_009",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        17,
+                        49,
+                        65
+                    ],
+        "sky_bottom":  [
+                           86,
+                           124,
+                           31
+                       ],
+        "ground_color":  [
+                             4,
+                             25,
+                             71
+                         ]
+    },
+    {
+        "id":  "scene_010",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        30,
+                        66,
+                        88
+                    ],
+        "sky_bottom":  [
+                           115,
+                           155,
+                           50
+                       ],
+        "ground_color":  [
+                             15,
+                             38,
+                             88
+                         ]
+    },
+    {
+        "id":  "scene_011",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        43,
+                        83,
+                        111
+                    ],
+        "sky_bottom":  [
+                           144,
+                           186,
+                           69
+                       ],
+        "ground_color":  [
+                             26,
+                             51,
+                             105
+                         ]
+    },
+    {
+        "id":  "scene_012",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        56,
+                        100,
+                        134
+                    ],
+        "sky_bottom":  [
+                           173,
+                           217,
+                           88
+                       ],
+        "ground_color":  [
+                             37,
+                             64,
+                             122
+                         ]
+    },
+    {
+        "id":  "scene_013",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        69,
+                        117,
+                        157
+                    ],
+        "sky_bottom":  [
+                           202,
+                           28,
+                           107
+                       ],
+        "ground_color":  [
+                             48,
+                             77,
+                             9
+                         ]
+    },
+    {
+        "id":  "scene_014",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        82,
+                        14,
+                        0
+                    ],
+        "sky_bottom":  [
+                           231,
+                           59,
+                           126
+                       ],
+        "ground_color":  [
+                             59,
+                             90,
+                             26
+                         ]
+    },
+    {
+        "id":  "scene_015",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        95,
+                        31,
+                        23
+                    ],
+        "sky_bottom":  [
+                           5,
+                           90,
+                           145
+                       ],
+        "ground_color":  [
+                             70,
+                             103,
+                             43
+                         ]
+    },
+    {
+        "id":  "scene_016",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        108,
+                        48,
+                        46
+                    ],
+        "sky_bottom":  [
+                           34,
+                           121,
+                           164
+                       ],
+        "ground_color":  [
+                             81,
+                             116,
+                             60
+                         ]
+    },
+    {
+        "id":  "scene_017",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        11,
+                        65,
+                        69
+                    ],
+        "sky_bottom":  [
+                           63,
+                           152,
+                           183
+                       ],
+        "ground_color":  [
+                             92,
+                             129,
+                             77
+                         ]
+    },
+    {
+        "id":  "scene_018",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        24,
+                        82,
+                        92
+                    ],
+        "sky_bottom":  [
+                           92,
+                           183,
+                           202
+                       ],
+        "ground_color":  [
+                             103,
+                             12,
+                             94
+                         ]
+    },
+    {
+        "id":  "scene_019",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        37,
+                        99,
+                        115
+                    ],
+        "sky_bottom":  [
+                           121,
+                           214,
+                           221
+                       ],
+        "ground_color":  [
+                             114,
+                             25,
+                             111
+                         ]
+    },
+    {
+        "id":  "scene_020",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        50,
+                        116,
+                        138
+                    ],
+        "sky_bottom":  [
+                           150,
+                           25,
+                           5
+                       ],
+        "ground_color":  [
+                             125,
+                             38,
+                             128
+                         ]
+    },
+    {
+        "id":  "scene_021",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        63,
+                        13,
+                        161
+                    ],
+        "sky_bottom":  [
+                           179,
+                           56,
+                           24
+                       ],
+        "ground_color":  [
+                             6,
+                             51,
+                             15
+                         ]
+    },
+    {
+        "id":  "scene_022",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        76,
+                        30,
+                        4
+                    ],
+        "sky_bottom":  [
+                           208,
+                           87,
+                           43
+                       ],
+        "ground_color":  [
+                             17,
+                             64,
+                             32
+                         ]
+    },
+    {
+        "id":  "scene_023",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        89,
+                        47,
+                        27
+                    ],
+        "sky_bottom":  [
+                           237,
+                           118,
+                           62
+                       ],
+        "ground_color":  [
+                             28,
+                             77,
+                             49
+                         ]
+    },
+    {
+        "id":  "scene_024",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        102,
+                        64,
+                        50
+                    ],
+        "sky_bottom":  [
+                           11,
+                           149,
+                           81
+                       ],
+        "ground_color":  [
+                             39,
+                             90,
+                             66
+                         ]
+    },
+    {
+        "id":  "scene_025",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        5,
+                        81,
+                        73
+                    ],
+        "sky_bottom":  [
+                           40,
+                           180,
+                           100
+                       ],
+        "ground_color":  [
+                             50,
+                             103,
+                             83
+                         ]
+    },
+    {
+        "id":  "scene_026",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        18,
+                        98,
+                        96
+                    ],
+        "sky_bottom":  [
+                           69,
+                           211,
+                           119
+                       ],
+        "ground_color":  [
+                             61,
+                             116,
+                             100
+                         ]
+    },
+    {
+        "id":  "scene_027",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        31,
+                        115,
+                        119
+                    ],
+        "sky_bottom":  [
+                           98,
+                           22,
+                           138
+                       ],
+        "ground_color":  [
+                             72,
+                             129,
+                             117
+                         ]
+    },
+    {
+        "id":  "scene_028",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        44,
+                        12,
+                        142
+                    ],
+        "sky_bottom":  [
+                           127,
+                           53,
+                           157
+                       ],
+        "ground_color":  [
+                             83,
+                             12,
+                             4
+                         ]
+    },
+    {
+        "id":  "scene_029",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        57,
+                        29,
+                        165
+                    ],
+        "sky_bottom":  [
+                           156,
+                           84,
+                           176
+                       ],
+        "ground_color":  [
+                             94,
+                             25,
+                             21
+                         ]
+    },
+    {
+        "id":  "scene_030",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        70,
+                        46,
+                        8
+                    ],
+        "sky_bottom":  [
+                           185,
+                           115,
+                           195
+                       ],
+        "ground_color":  [
+                             105,
+                             38,
+                             38
+                         ]
+    },
+    {
+        "id":  "scene_031",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        83,
+                        63,
+                        31
+                    ],
+        "sky_bottom":  [
+                           214,
+                           146,
+                           214
+                       ],
+        "ground_color":  [
+                             116,
+                             51,
+                             55
+                         ]
+    },
+    {
+        "id":  "scene_032",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        96,
+                        80,
+                        54
+                    ],
+        "sky_bottom":  [
+                           243,
+                           177,
+                           233
+                       ],
+        "ground_color":  [
+                             127,
+                             64,
+                             72
+                         ]
+    },
+    {
+        "id":  "scene_033",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        109,
+                        97,
+                        77
+                    ],
+        "sky_bottom":  [
+                           17,
+                           208,
+                           17
+                       ],
+        "ground_color":  [
+                             8,
+                             77,
+                             89
+                         ]
+    },
+    {
+        "id":  "scene_034",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        12,
+                        114,
+                        100
+                    ],
+        "sky_bottom":  [
+                           46,
+                           19,
+                           36
+                       ],
+        "ground_color":  [
+                             19,
+                             90,
+                             106
+                         ]
+    },
+    {
+        "id":  "scene_035",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        25,
+                        11,
+                        123
+                    ],
+        "sky_bottom":  [
+                           75,
+                           50,
+                           55
+                       ],
+        "ground_color":  [
+                             30,
+                             103,
+                             123
+                         ]
+    },
+    {
+        "id":  "scene_036",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        38,
+                        28,
+                        146
+                    ],
+        "sky_bottom":  [
+                           104,
+                           81,
+                           74
+                       ],
+        "ground_color":  [
+                             41,
+                             116,
+                             10
+                         ]
+    },
+    {
+        "id":  "scene_037",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        51,
+                        45,
+                        169
+                    ],
+        "sky_bottom":  [
+                           133,
+                           112,
+                           93
+                       ],
+        "ground_color":  [
+                             52,
+                             129,
+                             27
+                         ]
+    },
+    {
+        "id":  "scene_038",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        64,
+                        62,
+                        12
+                    ],
+        "sky_bottom":  [
+                           162,
+                           143,
+                           112
+                       ],
+        "ground_color":  [
+                             63,
+                             12,
+                             44
+                         ]
+    },
+    {
+        "id":  "scene_039",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        77,
+                        79,
+                        35
+                    ],
+        "sky_bottom":  [
+                           191,
+                           174,
+                           131
+                       ],
+        "ground_color":  [
+                             74,
+                             25,
+                             61
+                         ]
+    },
+    {
+        "id":  "scene_040",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        90,
+                        96,
+                        58
+                    ],
+        "sky_bottom":  [
+                           220,
+                           205,
+                           150
+                       ],
+        "ground_color":  [
+                             85,
+                             38,
+                             78
+                         ]
+    },
+    {
+        "id":  "scene_041",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        103,
+                        113,
+                        81
+                    ],
+        "sky_bottom":  [
+                           249,
+                           16,
+                           169
+                       ],
+        "ground_color":  [
+                             96,
+                             51,
+                             95
+                         ]
+    },
+    {
+        "id":  "scene_042",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        6,
+                        10,
+                        104
+                    ],
+        "sky_bottom":  [
+                           23,
+                           47,
+                           188
+                       ],
+        "ground_color":  [
+                             107,
+                             64,
+                             112
+                         ]
+    },
+    {
+        "id":  "scene_043",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        19,
+                        27,
+                        127
+                    ],
+        "sky_bottom":  [
+                           52,
+                           78,
+                           207
+                       ],
+        "ground_color":  [
+                             118,
+                             77,
+                             129
+                         ]
+    },
+    {
+        "id":  "scene_044",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        32,
+                        44,
+                        150
+                    ],
+        "sky_bottom":  [
+                           81,
+                           109,
+                           226
+                       ],
+        "ground_color":  [
+                             129,
+                             90,
+                             16
+                         ]
+    },
+    {
+        "id":  "scene_045",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        45,
+                        61,
+                        173
+                    ],
+        "sky_bottom":  [
+                           110,
+                           140,
+                           10
+                       ],
+        "ground_color":  [
+                             10,
+                             103,
+                             33
+                         ]
+    },
+    {
+        "id":  "scene_046",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        58,
+                        78,
+                        16
+                    ],
+        "sky_bottom":  [
+                           139,
+                           171,
+                           29
+                       ],
+        "ground_color":  [
+                             21,
+                             116,
+                             50
+                         ]
+    },
+    {
+        "id":  "scene_047",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        71,
+                        95,
+                        39
+                    ],
+        "sky_bottom":  [
+                           168,
+                           202,
+                           48
+                       ],
+        "ground_color":  [
+                             32,
+                             129,
+                             67
+                         ]
+    },
+    {
+        "id":  "scene_048",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        84,
+                        112,
+                        62
+                    ],
+        "sky_bottom":  [
+                           197,
+                           13,
+                           67
+                       ],
+        "ground_color":  [
+                             43,
+                             12,
+                             84
+                         ]
+    },
+    {
+        "id":  "scene_049",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        97,
+                        9,
+                        85
+                    ],
+        "sky_bottom":  [
+                           226,
+                           44,
+                           86
+                       ],
+        "ground_color":  [
+                             54,
+                             25,
+                             101
+                         ]
+    },
+    {
+        "id":  "scene_050",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        0,
+                        26,
+                        108
+                    ],
+        "sky_bottom":  [
+                           0,
+                           75,
+                           105
+                       ],
+        "ground_color":  [
+                             65,
+                             38,
+                             118
+                         ]
+    },
+    {
+        "id":  "scene_051",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        13,
+                        43,
+                        131
+                    ],
+        "sky_bottom":  [
+                           29,
+                           106,
+                           124
+                       ],
+        "ground_color":  [
+                             76,
+                             51,
+                             5
+                         ]
+    },
+    {
+        "id":  "scene_052",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        26,
+                        60,
+                        154
+                    ],
+        "sky_bottom":  [
+                           58,
+                           137,
+                           143
+                       ],
+        "ground_color":  [
+                             87,
+                             64,
+                             22
+                         ]
+    },
+    {
+        "id":  "scene_053",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        39,
+                        77,
+                        177
+                    ],
+        "sky_bottom":  [
+                           87,
+                           168,
+                           162
+                       ],
+        "ground_color":  [
+                             98,
+                             77,
+                             39
+                         ]
+    },
+    {
+        "id":  "scene_054",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        52,
+                        94,
+                        20
+                    ],
+        "sky_bottom":  [
+                           116,
+                           199,
+                           181
+                       ],
+        "ground_color":  [
+                             109,
+                             90,
+                             56
+                         ]
+    },
+    {
+        "id":  "scene_055",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        65,
+                        111,
+                        43
+                    ],
+        "sky_bottom":  [
+                           145,
+                           10,
+                           200
+                       ],
+        "ground_color":  [
+                             120,
+                             103,
+                             73
+                         ]
+    },
+    {
+        "id":  "scene_056",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        78,
+                        8,
+                        66
+                    ],
+        "sky_bottom":  [
+                           174,
+                           41,
+                           219
+                       ],
+        "ground_color":  [
+                             1,
+                             116,
+                             90
+                         ]
+    },
+    {
+        "id":  "scene_057",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        91,
+                        25,
+                        89
+                    ],
+        "sky_bottom":  [
+                           203,
+                           72,
+                           3
+                       ],
+        "ground_color":  [
+                             12,
+                             129,
+                             107
+                         ]
+    },
+    {
+        "id":  "scene_058",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        104,
+                        42,
+                        112
+                    ],
+        "sky_bottom":  [
+                           232,
+                           103,
+                           22
+                       ],
+        "ground_color":  [
+                             23,
+                             12,
+                             124
+                         ]
+    },
+    {
+        "id":  "scene_059",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        7,
+                        59,
+                        135
+                    ],
+        "sky_bottom":  [
+                           6,
+                           134,
+                           41
+                       ],
+        "ground_color":  [
+                             34,
+                             25,
+                             11
+                         ]
+    },
+    {
+        "id":  "scene_060",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        20,
+                        76,
+                        158
+                    ],
+        "sky_bottom":  [
+                           35,
+                           165,
+                           60
+                       ],
+        "ground_color":  [
+                             45,
+                             38,
+                             28
+                         ]
+    },
+    {
+        "id":  "scene_061",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        33,
+                        93,
+                        1
+                    ],
+        "sky_bottom":  [
+                           64,
+                           196,
+                           79
+                       ],
+        "ground_color":  [
+                             56,
+                             51,
+                             45
+                         ]
+    },
+    {
+        "id":  "scene_062",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        46,
+                        110,
+                        24
+                    ],
+        "sky_bottom":  [
+                           93,
+                           7,
+                           98
+                       ],
+        "ground_color":  [
+                             67,
+                             64,
+                             62
+                         ]
+    },
+    {
+        "id":  "scene_063",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        59,
+                        7,
+                        47
+                    ],
+        "sky_bottom":  [
+                           122,
+                           38,
+                           117
+                       ],
+        "ground_color":  [
+                             78,
+                             77,
+                             79
+                         ]
+    },
+    {
+        "id":  "scene_064",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        72,
+                        24,
+                        70
+                    ],
+        "sky_bottom":  [
+                           151,
+                           69,
+                           136
+                       ],
+        "ground_color":  [
+                             89,
+                             90,
+                             96
+                         ]
+    },
+    {
+        "id":  "scene_065",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        85,
+                        41,
+                        93
+                    ],
+        "sky_bottom":  [
+                           180,
+                           100,
+                           155
+                       ],
+        "ground_color":  [
+                             100,
+                             103,
+                             113
+                         ]
+    },
+    {
+        "id":  "scene_066",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        98,
+                        58,
+                        116
+                    ],
+        "sky_bottom":  [
+                           209,
+                           131,
+                           174
+                       ],
+        "ground_color":  [
+                             111,
+                             116,
+                             0
+                         ]
+    },
+    {
+        "id":  "scene_067",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        1,
+                        75,
+                        139
+                    ],
+        "sky_bottom":  [
+                           238,
+                           162,
+                           193
+                       ],
+        "ground_color":  [
+                             122,
+                             129,
+                             17
+                         ]
+    },
+    {
+        "id":  "scene_068",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        14,
+                        92,
+                        162
+                    ],
+        "sky_bottom":  [
+                           12,
+                           193,
+                           212
+                       ],
+        "ground_color":  [
+                             3,
+                             12,
+                             34
+                         ]
+    },
+    {
+        "id":  "scene_069",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        27,
+                        109,
+                        5
+                    ],
+        "sky_bottom":  [
+                           41,
+                           4,
+                           231
+                       ],
+        "ground_color":  [
+                             14,
+                             25,
+                             51
+                         ]
+    },
+    {
+        "id":  "scene_070",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        40,
+                        6,
+                        28
+                    ],
+        "sky_bottom":  [
+                           70,
+                           35,
+                           15
+                       ],
+        "ground_color":  [
+                             25,
+                             38,
+                             68
+                         ]
+    },
+    {
+        "id":  "scene_071",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        53,
+                        23,
+                        51
+                    ],
+        "sky_bottom":  [
+                           99,
+                           66,
+                           34
+                       ],
+        "ground_color":  [
+                             36,
+                             51,
+                             85
+                         ]
+    },
+    {
+        "id":  "scene_072",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        66,
+                        40,
+                        74
+                    ],
+        "sky_bottom":  [
+                           128,
+                           97,
+                           53
+                       ],
+        "ground_color":  [
+                             47,
+                             64,
+                             102
+                         ]
+    },
+    {
+        "id":  "scene_073",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        79,
+                        57,
+                        97
+                    ],
+        "sky_bottom":  [
+                           157,
+                           128,
+                           72
+                       ],
+        "ground_color":  [
+                             58,
+                             77,
+                             119
+                         ]
+    },
+    {
+        "id":  "scene_074",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        92,
+                        74,
+                        120
+                    ],
+        "sky_bottom":  [
+                           186,
+                           159,
+                           91
+                       ],
+        "ground_color":  [
+                             69,
+                             90,
+                             6
+                         ]
+    },
+    {
+        "id":  "scene_075",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        105,
+                        91,
+                        143
+                    ],
+        "sky_bottom":  [
+                           215,
+                           190,
+                           110
+                       ],
+        "ground_color":  [
+                             80,
+                             103,
+                             23
+                         ]
+    },
+    {
+        "id":  "scene_076",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        8,
+                        108,
+                        166
+                    ],
+        "sky_bottom":  [
+                           244,
+                           1,
+                           129
+                       ],
+        "ground_color":  [
+                             91,
+                             116,
+                             40
+                         ]
+    },
+    {
+        "id":  "scene_077",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        21,
+                        5,
+                        9
+                    ],
+        "sky_bottom":  [
+                           18,
+                           32,
+                           148
+                       ],
+        "ground_color":  [
+                             102,
+                             129,
+                             57
+                         ]
+    },
+    {
+        "id":  "scene_078",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        34,
+                        22,
+                        32
+                    ],
+        "sky_bottom":  [
+                           47,
+                           63,
+                           167
+                       ],
+        "ground_color":  [
+                             113,
+                             12,
+                             74
+                         ]
+    },
+    {
+        "id":  "scene_079",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        47,
+                        39,
+                        55
+                    ],
+        "sky_bottom":  [
+                           76,
+                           94,
+                           186
+                       ],
+        "ground_color":  [
+                             124,
+                             25,
+                             91
+                         ]
+    },
+    {
+        "id":  "scene_080",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        60,
+                        56,
+                        78
+                    ],
+        "sky_bottom":  [
+                           105,
+                           125,
+                           205
+                       ],
+        "ground_color":  [
+                             5,
+                             38,
+                             108
+                         ]
+    },
+    {
+        "id":  "scene_081",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        73,
+                        73,
+                        101
+                    ],
+        "sky_bottom":  [
+                           134,
+                           156,
+                           224
+                       ],
+        "ground_color":  [
+                             16,
+                             51,
+                             125
+                         ]
+    },
+    {
+        "id":  "scene_082",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        86,
+                        90,
+                        124
+                    ],
+        "sky_bottom":  [
+                           163,
+                           187,
+                           8
+                       ],
+        "ground_color":  [
+                             27,
+                             64,
+                             12
+                         ]
+    },
+    {
+        "id":  "scene_083",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        99,
+                        107,
+                        147
+                    ],
+        "sky_bottom":  [
+                           192,
+                           218,
+                           27
+                       ],
+        "ground_color":  [
+                             38,
+                             77,
+                             29
+                         ]
+    },
+    {
+        "id":  "scene_084",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        2,
+                        4,
+                        170
+                    ],
+        "sky_bottom":  [
+                           221,
+                           29,
+                           46
+                       ],
+        "ground_color":  [
+                             49,
+                             90,
+                             46
+                         ]
+    },
+    {
+        "id":  "scene_085",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        15,
+                        21,
+                        13
+                    ],
+        "sky_bottom":  [
+                           250,
+                           60,
+                           65
+                       ],
+        "ground_color":  [
+                             60,
+                             103,
+                             63
+                         ]
+    },
+    {
+        "id":  "scene_086",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        28,
+                        38,
+                        36
+                    ],
+        "sky_bottom":  [
+                           24,
+                           91,
+                           84
+                       ],
+        "ground_color":  [
+                             71,
+                             116,
+                             80
+                         ]
+    },
+    {
+        "id":  "scene_087",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        41,
+                        55,
+                        59
+                    ],
+        "sky_bottom":  [
+                           53,
+                           122,
+                           103
+                       ],
+        "ground_color":  [
+                             82,
+                             129,
+                             97
+                         ]
+    },
+    {
+        "id":  "scene_088",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        54,
+                        72,
+                        82
+                    ],
+        "sky_bottom":  [
+                           82,
+                           153,
+                           122
+                       ],
+        "ground_color":  [
+                             93,
+                             12,
+                             114
+                         ]
+    },
+    {
+        "id":  "scene_089",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        67,
+                        89,
+                        105
+                    ],
+        "sky_bottom":  [
+                           111,
+                           184,
+                           141
+                       ],
+        "ground_color":  [
+                             104,
+                             25,
+                             1
+                         ]
+    },
+    {
+        "id":  "scene_090",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        80,
+                        106,
+                        128
+                    ],
+        "sky_bottom":  [
+                           140,
+                           215,
+                           160
+                       ],
+        "ground_color":  [
+                             115,
+                             38,
+                             18
+                         ]
+    },
+    {
+        "id":  "scene_091",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        93,
+                        3,
+                        151
+                    ],
+        "sky_bottom":  [
+                           169,
+                           26,
+                           179
+                       ],
+        "ground_color":  [
+                             126,
+                             51,
+                             35
+                         ]
+    },
+    {
+        "id":  "scene_092",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        106,
+                        20,
+                        174
+                    ],
+        "sky_bottom":  [
+                           198,
+                           57,
+                           198
+                       ],
+        "ground_color":  [
+                             7,
+                             64,
+                             52
+                         ]
+    },
+    {
+        "id":  "scene_093",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        9,
+                        37,
+                        17
+                    ],
+        "sky_bottom":  [
+                           227,
+                           88,
+                           217
+                       ],
+        "ground_color":  [
+                             18,
+                             77,
+                             69
+                         ]
+    },
+    {
+        "id":  "scene_094",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        22,
+                        54,
+                        40
+                    ],
+        "sky_bottom":  [
+                           1,
+                           119,
+                           1
+                       ],
+        "ground_color":  [
+                             29,
+                             90,
+                             86
+                         ]
+    },
+    {
+        "id":  "scene_095",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        35,
+                        71,
+                        63
+                    ],
+        "sky_bottom":  [
+                           30,
+                           150,
+                           20
+                       ],
+        "ground_color":  [
+                             40,
+                             103,
+                             103
+                         ]
+    },
+    {
+        "id":  "scene_096",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        48,
+                        88,
+                        86
+                    ],
+        "sky_bottom":  [
+                           59,
+                           181,
+                           39
+                       ],
+        "ground_color":  [
+                             51,
+                             116,
+                             120
+                         ]
+    },
+    {
+        "id":  "scene_097",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        61,
+                        105,
+                        109
+                    ],
+        "sky_bottom":  [
+                           88,
+                           212,
+                           58
+                       ],
+        "ground_color":  [
+                             62,
+                             129,
+                             7
+                         ]
+    },
+    {
+        "id":  "scene_098",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        74,
+                        2,
+                        132
+                    ],
+        "sky_bottom":  [
+                           117,
+                           23,
+                           77
+                       ],
+        "ground_color":  [
+                             73,
+                             12,
+                             24
+                         ]
+    },
+    {
+        "id":  "scene_099",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        87,
+                        19,
+                        155
+                    ],
+        "sky_bottom":  [
+                           146,
+                           54,
+                           96
+                       ],
+        "ground_color":  [
+                             84,
+                             25,
+                             41
+                         ]
+    },
+    {
+        "id":  "scene_100",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        100,
+                        36,
+                        178
+                    ],
+        "sky_bottom":  [
+                           175,
+                           85,
+                           115
+                       ],
+        "ground_color":  [
+                             95,
+                             38,
+                             58
+                         ]
+    },
+    {
+        "id":  "scene_101",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        3,
+                        53,
+                        21
+                    ],
+        "sky_bottom":  [
+                           204,
+                           116,
+                           134
+                       ],
+        "ground_color":  [
+                             106,
+                             51,
+                             75
+                         ]
+    },
+    {
+        "id":  "scene_102",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        16,
+                        70,
+                        44
+                    ],
+        "sky_bottom":  [
+                           233,
+                           147,
+                           153
+                       ],
+        "ground_color":  [
+                             117,
+                             64,
+                             92
+                         ]
+    },
+    {
+        "id":  "scene_103",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        29,
+                        87,
+                        67
+                    ],
+        "sky_bottom":  [
+                           7,
+                           178,
+                           172
+                       ],
+        "ground_color":  [
+                             128,
+                             77,
+                             109
+                         ]
+    },
+    {
+        "id":  "scene_104",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        42,
+                        104,
+                        90
+                    ],
+        "sky_bottom":  [
+                           36,
+                           209,
+                           191
+                       ],
+        "ground_color":  [
+                             9,
+                             90,
+                             126
+                         ]
+    },
+    {
+        "id":  "scene_105",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        55,
+                        1,
+                        113
+                    ],
+        "sky_bottom":  [
+                           65,
+                           20,
+                           210
+                       ],
+        "ground_color":  [
+                             20,
+                             103,
+                             13
+                         ]
+    },
+    {
+        "id":  "scene_106",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        68,
+                        18,
+                        136
+                    ],
+        "sky_bottom":  [
+                           94,
+                           51,
+                           229
+                       ],
+        "ground_color":  [
+                             31,
+                             116,
+                             30
+                         ]
+    },
+    {
+        "id":  "scene_107",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        81,
+                        35,
+                        159
+                    ],
+        "sky_bottom":  [
+                           123,
+                           82,
+                           13
+                       ],
+        "ground_color":  [
+                             42,
+                             129,
+                             47
+                         ]
+    },
+    {
+        "id":  "scene_108",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        94,
+                        52,
+                        2
+                    ],
+        "sky_bottom":  [
+                           152,
+                           113,
+                           32
+                       ],
+        "ground_color":  [
+                             53,
+                             12,
+                             64
+                         ]
+    },
+    {
+        "id":  "scene_109",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        107,
+                        69,
+                        25
+                    ],
+        "sky_bottom":  [
+                           181,
+                           144,
+                           51
+                       ],
+        "ground_color":  [
+                             64,
+                             25,
+                             81
+                         ]
+    },
+    {
+        "id":  "scene_110",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        10,
+                        86,
+                        48
+                    ],
+        "sky_bottom":  [
+                           210,
+                           175,
+                           70
+                       ],
+        "ground_color":  [
+                             75,
+                             38,
+                             98
+                         ]
+    },
+    {
+        "id":  "scene_111",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        23,
+                        103,
+                        71
+                    ],
+        "sky_bottom":  [
+                           239,
+                           206,
+                           89
+                       ],
+        "ground_color":  [
+                             86,
+                             51,
+                             115
+                         ]
+    },
+    {
+        "id":  "scene_112",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        36,
+                        0,
+                        94
+                    ],
+        "sky_bottom":  [
+                           13,
+                           17,
+                           108
+                       ],
+        "ground_color":  [
+                             97,
+                             64,
+                             2
+                         ]
+    },
+    {
+        "id":  "scene_113",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        49,
+                        17,
+                        117
+                    ],
+        "sky_bottom":  [
+                           42,
+                           48,
+                           127
+                       ],
+        "ground_color":  [
+                             108,
+                             77,
+                             19
+                         ]
+    },
+    {
+        "id":  "scene_114",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        62,
+                        34,
+                        140
+                    ],
+        "sky_bottom":  [
+                           71,
+                           79,
+                           146
+                       ],
+        "ground_color":  [
+                             119,
+                             90,
+                             36
+                         ]
+    },
+    {
+        "id":  "scene_115",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        75,
+                        51,
+                        163
+                    ],
+        "sky_bottom":  [
+                           100,
+                           110,
+                           165
+                       ],
+        "ground_color":  [
+                             0,
+                             103,
+                             53
+                         ]
+    },
+    {
+        "id":  "scene_116",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        88,
+                        68,
+                        6
+                    ],
+        "sky_bottom":  [
+                           129,
+                           141,
+                           184
+                       ],
+        "ground_color":  [
+                             11,
+                             116,
+                             70
+                         ]
+    },
+    {
+        "id":  "scene_117",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        101,
+                        85,
+                        29
+                    ],
+        "sky_bottom":  [
+                           158,
+                           172,
+                           203
+                       ],
+        "ground_color":  [
+                             22,
+                             129,
+                             87
+                         ]
+    },
+    {
+        "id":  "scene_118",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        4,
+                        102,
+                        52
+                    ],
+        "sky_bottom":  [
+                           187,
+                           203,
+                           222
+                       ],
+        "ground_color":  [
+                             33,
+                             12,
+                             104
+                         ]
+    },
+    {
+        "id":  "scene_119",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        17,
+                        119,
+                        75
+                    ],
+        "sky_bottom":  [
+                           216,
+                           14,
+                           6
+                       ],
+        "ground_color":  [
+                             44,
+                             25,
+                             121
+                         ]
+    },
+    {
+        "id":  "scene_120",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        30,
+                        16,
+                        98
+                    ],
+        "sky_bottom":  [
+                           245,
+                           45,
+                           25
+                       ],
+        "ground_color":  [
+                             55,
+                             38,
+                             8
+                         ]
+    },
+    {
+        "id":  "scene_121",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        43,
+                        33,
+                        121
+                    ],
+        "sky_bottom":  [
+                           19,
+                           76,
+                           44
+                       ],
+        "ground_color":  [
+                             66,
+                             51,
+                             25
+                         ]
+    },
+    {
+        "id":  "scene_122",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        56,
+                        50,
+                        144
+                    ],
+        "sky_bottom":  [
+                           48,
+                           107,
+                           63
+                       ],
+        "ground_color":  [
+                             77,
+                             64,
+                             42
+                         ]
+    },
+    {
+        "id":  "scene_123",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        69,
+                        67,
+                        167
+                    ],
+        "sky_bottom":  [
+                           77,
+                           138,
+                           82
+                       ],
+        "ground_color":  [
+                             88,
+                             77,
+                             59
+                         ]
+    },
+    {
+        "id":  "scene_124",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        82,
+                        84,
+                        10
+                    ],
+        "sky_bottom":  [
+                           106,
+                           169,
+                           101
+                       ],
+        "ground_color":  [
+                             99,
+                             90,
+                             76
+                         ]
+    },
+    {
+        "id":  "scene_125",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        95,
+                        101,
+                        33
+                    ],
+        "sky_bottom":  [
+                           135,
+                           200,
+                           120
+                       ],
+        "ground_color":  [
+                             110,
+                             103,
+                             93
+                         ]
+    },
+    {
+        "id":  "scene_126",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        108,
+                        118,
+                        56
+                    ],
+        "sky_bottom":  [
+                           164,
+                           11,
+                           139
+                       ],
+        "ground_color":  [
+                             121,
+                             116,
+                             110
+                         ]
+    },
+    {
+        "id":  "scene_127",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        11,
+                        15,
+                        79
+                    ],
+        "sky_bottom":  [
+                           193,
+                           42,
+                           158
+                       ],
+        "ground_color":  [
+                             2,
+                             129,
+                             127
+                         ]
+    },
+    {
+        "id":  "scene_128",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        24,
+                        32,
+                        102
+                    ],
+        "sky_bottom":  [
+                           222,
+                           73,
+                           177
+                       ],
+        "ground_color":  [
+                             13,
+                             12,
+                             14
+                         ]
+    },
+    {
+        "id":  "scene_129",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        37,
+                        49,
+                        125
+                    ],
+        "sky_bottom":  [
+                           251,
+                           104,
+                           196
+                       ],
+        "ground_color":  [
+                             24,
+                             25,
+                             31
+                         ]
+    },
+    {
+        "id":  "scene_130",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        50,
+                        66,
+                        148
+                    ],
+        "sky_bottom":  [
+                           25,
+                           135,
+                           215
+                       ],
+        "ground_color":  [
+                             35,
+                             38,
+                             48
+                         ]
+    },
+    {
+        "id":  "scene_131",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        63,
+                        83,
+                        171
+                    ],
+        "sky_bottom":  [
+                           54,
+                           166,
+                           234
+                       ],
+        "ground_color":  [
+                             46,
+                             51,
+                             65
+                         ]
+    },
+    {
+        "id":  "scene_132",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        76,
+                        100,
+                        14
+                    ],
+        "sky_bottom":  [
+                           83,
+                           197,
+                           18
+                       ],
+        "ground_color":  [
+                             57,
+                             64,
+                             82
+                         ]
+    },
+    {
+        "id":  "scene_133",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        89,
+                        117,
+                        37
+                    ],
+        "sky_bottom":  [
+                           112,
+                           8,
+                           37
+                       ],
+        "ground_color":  [
+                             68,
+                             77,
+                             99
+                         ]
+    },
+    {
+        "id":  "scene_134",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        102,
+                        14,
+                        60
+                    ],
+        "sky_bottom":  [
+                           141,
+                           39,
+                           56
+                       ],
+        "ground_color":  [
+                             79,
+                             90,
+                             116
+                         ]
+    },
+    {
+        "id":  "scene_135",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        5,
+                        31,
+                        83
+                    ],
+        "sky_bottom":  [
+                           170,
+                           70,
+                           75
+                       ],
+        "ground_color":  [
+                             90,
+                             103,
+                             3
+                         ]
+    },
+    {
+        "id":  "scene_136",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        18,
+                        48,
+                        106
+                    ],
+        "sky_bottom":  [
+                           199,
+                           101,
+                           94
+                       ],
+        "ground_color":  [
+                             101,
+                             116,
+                             20
+                         ]
+    },
+    {
+        "id":  "scene_137",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        31,
+                        65,
+                        129
+                    ],
+        "sky_bottom":  [
+                           228,
+                           132,
+                           113
+                       ],
+        "ground_color":  [
+                             112,
+                             129,
+                             37
+                         ]
+    },
+    {
+        "id":  "scene_138",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        44,
+                        82,
+                        152
+                    ],
+        "sky_bottom":  [
+                           2,
+                           163,
+                           132
+                       ],
+        "ground_color":  [
+                             123,
+                             12,
+                             54
+                         ]
+    },
+    {
+        "id":  "scene_139",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        57,
+                        99,
+                        175
+                    ],
+        "sky_bottom":  [
+                           31,
+                           194,
+                           151
+                       ],
+        "ground_color":  [
+                             4,
+                             25,
+                             71
+                         ]
+    },
+    {
+        "id":  "scene_140",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        70,
+                        116,
+                        18
+                    ],
+        "sky_bottom":  [
+                           60,
+                           5,
+                           170
+                       ],
+        "ground_color":  [
+                             15,
+                             38,
+                             88
+                         ]
+    },
+    {
+        "id":  "scene_141",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        83,
+                        13,
+                        41
+                    ],
+        "sky_bottom":  [
+                           89,
+                           36,
+                           189
+                       ],
+        "ground_color":  [
+                             26,
+                             51,
+                             105
+                         ]
+    },
+    {
+        "id":  "scene_142",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        96,
+                        30,
+                        64
+                    ],
+        "sky_bottom":  [
+                           118,
+                           67,
+                           208
+                       ],
+        "ground_color":  [
+                             37,
+                             64,
+                             122
+                         ]
+    },
+    {
+        "id":  "scene_143",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        109,
+                        47,
+                        87
+                    ],
+        "sky_bottom":  [
+                           147,
+                           98,
+                           227
+                       ],
+        "ground_color":  [
+                             48,
+                             77,
+                             9
+                         ]
+    },
+    {
+        "id":  "scene_144",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        12,
+                        64,
+                        110
+                    ],
+        "sky_bottom":  [
+                           176,
+                           129,
+                           11
+                       ],
+        "ground_color":  [
+                             59,
+                             90,
+                             26
+                         ]
+    },
+    {
+        "id":  "scene_145",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        25,
+                        81,
+                        133
+                    ],
+        "sky_bottom":  [
+                           205,
+                           160,
+                           30
+                       ],
+        "ground_color":  [
+                             70,
+                             103,
+                             43
+                         ]
+    },
+    {
+        "id":  "scene_146",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        38,
+                        98,
+                        156
+                    ],
+        "sky_bottom":  [
+                           234,
+                           191,
+                           49
+                       ],
+        "ground_color":  [
+                             81,
+                             116,
+                             60
+                         ]
+    },
+    {
+        "id":  "scene_147",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        51,
+                        115,
+                        179
+                    ],
+        "sky_bottom":  [
+                           8,
+                           2,
+                           68
+                       ],
+        "ground_color":  [
+                             92,
+                             129,
+                             77
+                         ]
+    },
+    {
+        "id":  "scene_148",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        64,
+                        12,
+                        22
+                    ],
+        "sky_bottom":  [
+                           37,
+                           33,
+                           87
+                       ],
+        "ground_color":  [
+                             103,
+                             12,
+                             94
+                         ]
+    },
+    {
+        "id":  "scene_149",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        77,
+                        29,
+                        45
+                    ],
+        "sky_bottom":  [
+                           66,
+                           64,
+                           106
+                       ],
+        "ground_color":  [
+                             114,
+                             25,
+                             111
+                         ]
+    },
+    {
+        "id":  "scene_150",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        90,
+                        46,
+                        68
+                    ],
+        "sky_bottom":  [
+                           95,
+                           95,
+                           125
+                       ],
+        "ground_color":  [
+                             125,
+                             38,
+                             128
+                         ]
+    },
+    {
+        "id":  "scene_151",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        103,
+                        63,
+                        91
+                    ],
+        "sky_bottom":  [
+                           124,
+                           126,
+                           144
+                       ],
+        "ground_color":  [
+                             6,
+                             51,
+                             15
+                         ]
+    },
+    {
+        "id":  "scene_152",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        6,
+                        80,
+                        114
+                    ],
+        "sky_bottom":  [
+                           153,
+                           157,
+                           163
+                       ],
+        "ground_color":  [
+                             17,
+                             64,
+                             32
+                         ]
+    },
+    {
+        "id":  "scene_153",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        19,
+                        97,
+                        137
+                    ],
+        "sky_bottom":  [
+                           182,
+                           188,
+                           182
+                       ],
+        "ground_color":  [
+                             28,
+                             77,
+                             49
+                         ]
+    },
+    {
+        "id":  "scene_154",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        32,
+                        114,
+                        160
+                    ],
+        "sky_bottom":  [
+                           211,
+                           219,
+                           201
+                       ],
+        "ground_color":  [
+                             39,
+                             90,
+                             66
+                         ]
+    },
+    {
+        "id":  "scene_155",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        45,
+                        11,
+                        3
+                    ],
+        "sky_bottom":  [
+                           240,
+                           30,
+                           220
+                       ],
+        "ground_color":  [
+                             50,
+                             103,
+                             83
+                         ]
+    },
+    {
+        "id":  "scene_156",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        58,
+                        28,
+                        26
+                    ],
+        "sky_bottom":  [
+                           14,
+                           61,
+                           4
+                       ],
+        "ground_color":  [
+                             61,
+                             116,
+                             100
+                         ]
+    },
+    {
+        "id":  "scene_157",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        71,
+                        45,
+                        49
+                    ],
+        "sky_bottom":  [
+                           43,
+                           92,
+                           23
+                       ],
+        "ground_color":  [
+                             72,
+                             129,
+                             117
+                         ]
+    },
+    {
+        "id":  "scene_158",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        84,
+                        62,
+                        72
+                    ],
+        "sky_bottom":  [
+                           72,
+                           123,
+                           42
+                       ],
+        "ground_color":  [
+                             83,
+                             12,
+                             4
+                         ]
+    },
+    {
+        "id":  "scene_159",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        97,
+                        79,
+                        95
+                    ],
+        "sky_bottom":  [
+                           101,
+                           154,
+                           61
+                       ],
+        "ground_color":  [
+                             94,
+                             25,
+                             21
+                         ]
+    },
+    {
+        "id":  "scene_160",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        0,
+                        96,
+                        118
+                    ],
+        "sky_bottom":  [
+                           130,
+                           185,
+                           80
+                       ],
+        "ground_color":  [
+                             105,
+                             38,
+                             38
+                         ]
+    },
+    {
+        "id":  "scene_161",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        13,
+                        113,
+                        141
+                    ],
+        "sky_bottom":  [
+                           159,
+                           216,
+                           99
+                       ],
+        "ground_color":  [
+                             116,
+                             51,
+                             55
+                         ]
+    },
+    {
+        "id":  "scene_162",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        26,
+                        10,
+                        164
+                    ],
+        "sky_bottom":  [
+                           188,
+                           27,
+                           118
+                       ],
+        "ground_color":  [
+                             127,
+                             64,
+                             72
+                         ]
+    },
+    {
+        "id":  "scene_163",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        39,
+                        27,
+                        7
+                    ],
+        "sky_bottom":  [
+                           217,
+                           58,
+                           137
+                       ],
+        "ground_color":  [
+                             8,
+                             77,
+                             89
+                         ]
+    },
+    {
+        "id":  "scene_164",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        52,
+                        44,
+                        30
+                    ],
+        "sky_bottom":  [
+                           246,
+                           89,
+                           156
+                       ],
+        "ground_color":  [
+                             19,
+                             90,
+                             106
+                         ]
+    },
+    {
+        "id":  "scene_165",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        65,
+                        61,
+                        53
+                    ],
+        "sky_bottom":  [
+                           20,
+                           120,
+                           175
+                       ],
+        "ground_color":  [
+                             30,
+                             103,
+                             123
+                         ]
+    },
+    {
+        "id":  "scene_166",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        78,
+                        78,
+                        76
+                    ],
+        "sky_bottom":  [
+                           49,
+                           151,
+                           194
+                       ],
+        "ground_color":  [
+                             41,
+                             116,
+                             10
+                         ]
+    },
+    {
+        "id":  "scene_167",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        91,
+                        95,
+                        99
+                    ],
+        "sky_bottom":  [
+                           78,
+                           182,
+                           213
+                       ],
+        "ground_color":  [
+                             52,
+                             129,
+                             27
+                         ]
+    },
+    {
+        "id":  "scene_168",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        104,
+                        112,
+                        122
+                    ],
+        "sky_bottom":  [
+                           107,
+                           213,
+                           232
+                       ],
+        "ground_color":  [
+                             63,
+                             12,
+                             44
+                         ]
+    },
+    {
+        "id":  "scene_169",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        7,
+                        9,
+                        145
+                    ],
+        "sky_bottom":  [
+                           136,
+                           24,
+                           16
+                       ],
+        "ground_color":  [
+                             74,
+                             25,
+                             61
+                         ]
+    },
+    {
+        "id":  "scene_170",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        20,
+                        26,
+                        168
+                    ],
+        "sky_bottom":  [
+                           165,
+                           55,
+                           35
+                       ],
+        "ground_color":  [
+                             85,
+                             38,
+                             78
+                         ]
+    },
+    {
+        "id":  "scene_171",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        33,
+                        43,
+                        11
+                    ],
+        "sky_bottom":  [
+                           194,
+                           86,
+                           54
+                       ],
+        "ground_color":  [
+                             96,
+                             51,
+                             95
+                         ]
+    },
+    {
+        "id":  "scene_172",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        46,
+                        60,
+                        34
+                    ],
+        "sky_bottom":  [
+                           223,
+                           117,
+                           73
+                       ],
+        "ground_color":  [
+                             107,
+                             64,
+                             112
+                         ]
+    },
+    {
+        "id":  "scene_173",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        59,
+                        77,
+                        57
+                    ],
+        "sky_bottom":  [
+                           252,
+                           148,
+                           92
+                       ],
+        "ground_color":  [
+                             118,
+                             77,
+                             129
+                         ]
+    },
+    {
+        "id":  "scene_174",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        72,
+                        94,
+                        80
+                    ],
+        "sky_bottom":  [
+                           26,
+                           179,
+                           111
+                       ],
+        "ground_color":  [
+                             129,
+                             90,
+                             16
+                         ]
+    },
+    {
+        "id":  "scene_175",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        85,
+                        111,
+                        103
+                    ],
+        "sky_bottom":  [
+                           55,
+                           210,
+                           130
+                       ],
+        "ground_color":  [
+                             10,
+                             103,
+                             33
+                         ]
+    },
+    {
+        "id":  "scene_176",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        98,
+                        8,
+                        126
+                    ],
+        "sky_bottom":  [
+                           84,
+                           21,
+                           149
+                       ],
+        "ground_color":  [
+                             21,
+                             116,
+                             50
+                         ]
+    },
+    {
+        "id":  "scene_177",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        1,
+                        25,
+                        149
+                    ],
+        "sky_bottom":  [
+                           113,
+                           52,
+                           168
+                       ],
+        "ground_color":  [
+                             32,
+                             129,
+                             67
+                         ]
+    },
+    {
+        "id":  "scene_178",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        14,
+                        42,
+                        172
+                    ],
+        "sky_bottom":  [
+                           142,
+                           83,
+                           187
+                       ],
+        "ground_color":  [
+                             43,
+                             12,
+                             84
+                         ]
+    },
+    {
+        "id":  "scene_179",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        27,
+                        59,
+                        15
+                    ],
+        "sky_bottom":  [
+                           171,
+                           114,
+                           206
+                       ],
+        "ground_color":  [
+                             54,
+                             25,
+                             101
+                         ]
+    },
+    {
+        "id":  "scene_180",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        40,
+                        76,
+                        38
+                    ],
+        "sky_bottom":  [
+                           200,
+                           145,
+                           225
+                       ],
+        "ground_color":  [
+                             65,
+                             38,
+                             118
+                         ]
+    },
+    {
+        "id":  "scene_181",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        53,
+                        93,
+                        61
+                    ],
+        "sky_bottom":  [
+                           229,
+                           176,
+                           9
+                       ],
+        "ground_color":  [
+                             76,
+                             51,
+                             5
+                         ]
+    },
+    {
+        "id":  "scene_182",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        66,
+                        110,
+                        84
+                    ],
+        "sky_bottom":  [
+                           3,
+                           207,
+                           28
+                       ],
+        "ground_color":  [
+                             87,
+                             64,
+                             22
+                         ]
+    },
+    {
+        "id":  "scene_183",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        79,
+                        7,
+                        107
+                    ],
+        "sky_bottom":  [
+                           32,
+                           18,
+                           47
+                       ],
+        "ground_color":  [
+                             98,
+                             77,
+                             39
+                         ]
+    },
+    {
+        "id":  "scene_184",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        92,
+                        24,
+                        130
+                    ],
+        "sky_bottom":  [
+                           61,
+                           49,
+                           66
+                       ],
+        "ground_color":  [
+                             109,
+                             90,
+                             56
+                         ]
+    },
+    {
+        "id":  "scene_185",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        105,
+                        41,
+                        153
+                    ],
+        "sky_bottom":  [
+                           90,
+                           80,
+                           85
+                       ],
+        "ground_color":  [
+                             120,
+                             103,
+                             73
+                         ]
+    },
+    {
+        "id":  "scene_186",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        8,
+                        58,
+                        176
+                    ],
+        "sky_bottom":  [
+                           119,
+                           111,
+                           104
+                       ],
+        "ground_color":  [
+                             1,
+                             116,
+                             90
+                         ]
+    },
+    {
+        "id":  "scene_187",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        21,
+                        75,
+                        19
+                    ],
+        "sky_bottom":  [
+                           148,
+                           142,
+                           123
+                       ],
+        "ground_color":  [
+                             12,
+                             129,
+                             107
+                         ]
+    },
+    {
+        "id":  "scene_188",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        34,
+                        92,
+                        42
+                    ],
+        "sky_bottom":  [
+                           177,
+                           173,
+                           142
+                       ],
+        "ground_color":  [
+                             23,
+                             12,
+                             124
+                         ]
+    },
+    {
+        "id":  "scene_189",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        47,
+                        109,
+                        65
+                    ],
+        "sky_bottom":  [
+                           206,
+                           204,
+                           161
+                       ],
+        "ground_color":  [
+                             34,
+                             25,
+                             11
+                         ]
+    },
+    {
+        "id":  "scene_190",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        60,
+                        6,
+                        88
+                    ],
+        "sky_bottom":  [
+                           235,
+                           15,
+                           180
+                       ],
+        "ground_color":  [
+                             45,
+                             38,
+                             28
+                         ]
+    },
+    {
+        "id":  "scene_191",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        73,
+                        23,
+                        111
+                    ],
+        "sky_bottom":  [
+                           9,
+                           46,
+                           199
+                       ],
+        "ground_color":  [
+                             56,
+                             51,
+                             45
+                         ]
+    },
+    {
+        "id":  "scene_192",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        86,
+                        40,
+                        134
+                    ],
+        "sky_bottom":  [
+                           38,
+                           77,
+                           218
+                       ],
+        "ground_color":  [
+                             67,
+                             64,
+                             62
+                         ]
+    },
+    {
+        "id":  "scene_193",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        99,
+                        57,
+                        157
+                    ],
+        "sky_bottom":  [
+                           67,
+                           108,
+                           2
+                       ],
+        "ground_color":  [
+                             78,
+                             77,
+                             79
+                         ]
+    },
+    {
+        "id":  "scene_194",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        2,
+                        74,
+                        0
+                    ],
+        "sky_bottom":  [
+                           96,
+                           139,
+                           21
+                       ],
+        "ground_color":  [
+                             89,
+                             90,
+                             96
+                         ]
+    },
+    {
+        "id":  "scene_195",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        15,
+                        91,
+                        23
+                    ],
+        "sky_bottom":  [
+                           125,
+                           170,
+                           40
+                       ],
+        "ground_color":  [
+                             100,
+                             103,
+                             113
+                         ]
+    },
+    {
+        "id":  "scene_196",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        28,
+                        108,
+                        46
+                    ],
+        "sky_bottom":  [
+                           154,
+                           201,
+                           59
+                       ],
+        "ground_color":  [
+                             111,
+                             116,
+                             0
+                         ]
+    },
+    {
+        "id":  "scene_197",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        41,
+                        5,
+                        69
+                    ],
+        "sky_bottom":  [
+                           183,
+                           12,
+                           78
+                       ],
+        "ground_color":  [
+                             122,
+                             129,
+                             17
+                         ]
+    },
+    {
+        "id":  "scene_198",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        54,
+                        22,
+                        92
+                    ],
+        "sky_bottom":  [
+                           212,
+                           43,
+                           97
+                       ],
+        "ground_color":  [
+                             3,
+                             12,
+                             34
+                         ]
+    },
+    {
+        "id":  "scene_199",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        67,
+                        39,
+                        115
+                    ],
+        "sky_bottom":  [
+                           241,
+                           74,
+                           116
+                       ],
+        "ground_color":  [
+                             14,
+                             25,
+                             51
+                         ]
+    },
+    {
+        "id":  "scene_200",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        80,
+                        56,
+                        138
+                    ],
+        "sky_bottom":  [
+                           15,
+                           105,
+                           135
+                       ],
+        "ground_color":  [
+                             25,
+                             38,
+                             68
+                         ]
+    },
+    {
+        "id":  "scene_201",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        93,
+                        73,
+                        161
+                    ],
+        "sky_bottom":  [
+                           44,
+                           136,
+                           154
+                       ],
+        "ground_color":  [
+                             36,
+                             51,
+                             85
+                         ]
+    },
+    {
+        "id":  "scene_202",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        106,
+                        90,
+                        4
+                    ],
+        "sky_bottom":  [
+                           73,
+                           167,
+                           173
+                       ],
+        "ground_color":  [
+                             47,
+                             64,
+                             102
+                         ]
+    },
+    {
+        "id":  "scene_203",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        9,
+                        107,
+                        27
+                    ],
+        "sky_bottom":  [
+                           102,
+                           198,
+                           192
+                       ],
+        "ground_color":  [
+                             58,
+                             77,
+                             119
+                         ]
+    },
+    {
+        "id":  "scene_204",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        22,
+                        4,
+                        50
+                    ],
+        "sky_bottom":  [
+                           131,
+                           9,
+                           211
+                       ],
+        "ground_color":  [
+                             69,
+                             90,
+                             6
+                         ]
+    },
+    {
+        "id":  "scene_205",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        35,
+                        21,
+                        73
+                    ],
+        "sky_bottom":  [
+                           160,
+                           40,
+                           230
+                       ],
+        "ground_color":  [
+                             80,
+                             103,
+                             23
+                         ]
+    },
+    {
+        "id":  "scene_206",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        48,
+                        38,
+                        96
+                    ],
+        "sky_bottom":  [
+                           189,
+                           71,
+                           14
+                       ],
+        "ground_color":  [
+                             91,
+                             116,
+                             40
+                         ]
+    },
+    {
+        "id":  "scene_207",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        61,
+                        55,
+                        119
+                    ],
+        "sky_bottom":  [
+                           218,
+                           102,
+                           33
+                       ],
+        "ground_color":  [
+                             102,
+                             129,
+                             57
+                         ]
+    },
+    {
+        "id":  "scene_208",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        74,
+                        72,
+                        142
+                    ],
+        "sky_bottom":  [
+                           247,
+                           133,
+                           52
+                       ],
+        "ground_color":  [
+                             113,
+                             12,
+                             74
+                         ]
+    },
+    {
+        "id":  "scene_209",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        87,
+                        89,
+                        165
+                    ],
+        "sky_bottom":  [
+                           21,
+                           164,
+                           71
+                       ],
+        "ground_color":  [
+                             124,
+                             25,
+                             91
+                         ]
+    },
+    {
+        "id":  "scene_210",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        100,
+                        106,
+                        8
+                    ],
+        "sky_bottom":  [
+                           50,
+                           195,
+                           90
+                       ],
+        "ground_color":  [
+                             5,
+                             38,
+                             108
+                         ]
+    },
+    {
+        "id":  "scene_211",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        3,
+                        3,
+                        31
+                    ],
+        "sky_bottom":  [
+                           79,
+                           6,
+                           109
+                       ],
+        "ground_color":  [
+                             16,
+                             51,
+                             125
+                         ]
+    },
+    {
+        "id":  "scene_212",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        16,
+                        20,
+                        54
+                    ],
+        "sky_bottom":  [
+                           108,
+                           37,
+                           128
+                       ],
+        "ground_color":  [
+                             27,
+                             64,
+                             12
+                         ]
+    },
+    {
+        "id":  "scene_213",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        29,
+                        37,
+                        77
+                    ],
+        "sky_bottom":  [
+                           137,
+                           68,
+                           147
+                       ],
+        "ground_color":  [
+                             38,
+                             77,
+                             29
+                         ]
+    },
+    {
+        "id":  "scene_214",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        42,
+                        54,
+                        100
+                    ],
+        "sky_bottom":  [
+                           166,
+                           99,
+                           166
+                       ],
+        "ground_color":  [
+                             49,
+                             90,
+                             46
+                         ]
+    },
+    {
+        "id":  "scene_215",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        55,
+                        71,
+                        123
+                    ],
+        "sky_bottom":  [
+                           195,
+                           130,
+                           185
+                       ],
+        "ground_color":  [
+                             60,
+                             103,
+                             63
+                         ]
+    },
+    {
+        "id":  "scene_216",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        68,
+                        88,
+                        146
+                    ],
+        "sky_bottom":  [
+                           224,
+                           161,
+                           204
+                       ],
+        "ground_color":  [
+                             71,
+                             116,
+                             80
+                         ]
+    },
+    {
+        "id":  "scene_217",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        81,
+                        105,
+                        169
+                    ],
+        "sky_bottom":  [
+                           253,
+                           192,
+                           223
+                       ],
+        "ground_color":  [
+                             82,
+                             129,
+                             97
+                         ]
+    },
+    {
+        "id":  "scene_218",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        94,
+                        2,
+                        12
+                    ],
+        "sky_bottom":  [
+                           27,
+                           3,
+                           7
+                       ],
+        "ground_color":  [
+                             93,
+                             12,
+                             114
+                         ]
+    },
+    {
+        "id":  "scene_219",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        107,
+                        19,
+                        35
+                    ],
+        "sky_bottom":  [
+                           56,
+                           34,
+                           26
+                       ],
+        "ground_color":  [
+                             104,
+                             25,
+                             1
+                         ]
+    },
+    {
+        "id":  "scene_220",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        10,
+                        36,
+                        58
+                    ],
+        "sky_bottom":  [
+                           85,
+                           65,
+                           45
+                       ],
+        "ground_color":  [
+                             115,
+                             38,
+                             18
+                         ]
+    },
+    {
+        "id":  "scene_221",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        23,
+                        53,
+                        81
+                    ],
+        "sky_bottom":  [
+                           114,
+                           96,
+                           64
+                       ],
+        "ground_color":  [
+                             126,
+                             51,
+                             35
+                         ]
+    },
+    {
+        "id":  "scene_222",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        36,
+                        70,
+                        104
+                    ],
+        "sky_bottom":  [
+                           143,
+                           127,
+                           83
+                       ],
+        "ground_color":  [
+                             7,
+                             64,
+                             52
+                         ]
+    },
+    {
+        "id":  "scene_223",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        49,
+                        87,
+                        127
+                    ],
+        "sky_bottom":  [
+                           172,
+                           158,
+                           102
+                       ],
+        "ground_color":  [
+                             18,
+                             77,
+                             69
+                         ]
+    },
+    {
+        "id":  "scene_224",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        62,
+                        104,
+                        150
+                    ],
+        "sky_bottom":  [
+                           201,
+                           189,
+                           121
+                       ],
+        "ground_color":  [
+                             29,
+                             90,
+                             86
+                         ]
+    },
+    {
+        "id":  "scene_225",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        75,
+                        1,
+                        173
+                    ],
+        "sky_bottom":  [
+                           230,
+                           0,
+                           140
+                       ],
+        "ground_color":  [
+                             40,
+                             103,
+                             103
+                         ]
+    },
+    {
+        "id":  "scene_226",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        88,
+                        18,
+                        16
+                    ],
+        "sky_bottom":  [
+                           4,
+                           31,
+                           159
+                       ],
+        "ground_color":  [
+                             51,
+                             116,
+                             120
+                         ]
+    },
+    {
+        "id":  "scene_227",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        101,
+                        35,
+                        39
+                    ],
+        "sky_bottom":  [
+                           33,
+                           62,
+                           178
+                       ],
+        "ground_color":  [
+                             62,
+                             129,
+                             7
+                         ]
+    },
+    {
+        "id":  "scene_228",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        4,
+                        52,
+                        62
+                    ],
+        "sky_bottom":  [
+                           62,
+                           93,
+                           197
+                       ],
+        "ground_color":  [
+                             73,
+                             12,
+                             24
+                         ]
+    },
+    {
+        "id":  "scene_229",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        17,
+                        69,
+                        85
+                    ],
+        "sky_bottom":  [
+                           91,
+                           124,
+                           216
+                       ],
+        "ground_color":  [
+                             84,
+                             25,
+                             41
+                         ]
+    },
+    {
+        "id":  "scene_230",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        30,
+                        86,
+                        108
+                    ],
+        "sky_bottom":  [
+                           120,
+                           155,
+                           0
+                       ],
+        "ground_color":  [
+                             95,
+                             38,
+                             58
+                         ]
+    },
+    {
+        "id":  "scene_231",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        43,
+                        103,
+                        131
+                    ],
+        "sky_bottom":  [
+                           149,
+                           186,
+                           19
+                       ],
+        "ground_color":  [
+                             106,
+                             51,
+                             75
+                         ]
+    },
+    {
+        "id":  "scene_232",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        56,
+                        0,
+                        154
+                    ],
+        "sky_bottom":  [
+                           178,
+                           217,
+                           38
+                       ],
+        "ground_color":  [
+                             117,
+                             64,
+                             92
+                         ]
+    },
+    {
+        "id":  "scene_233",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        69,
+                        17,
+                        177
+                    ],
+        "sky_bottom":  [
+                           207,
+                           28,
+                           57
+                       ],
+        "ground_color":  [
+                             128,
+                             77,
+                             109
+                         ]
+    },
+    {
+        "id":  "scene_234",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        82,
+                        34,
+                        20
+                    ],
+        "sky_bottom":  [
+                           236,
+                           59,
+                           76
+                       ],
+        "ground_color":  [
+                             9,
+                             90,
+                             126
+                         ]
+    },
+    {
+        "id":  "scene_235",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        95,
+                        51,
+                        43
+                    ],
+        "sky_bottom":  [
+                           10,
+                           90,
+                           95
+                       ],
+        "ground_color":  [
+                             20,
+                             103,
+                             13
+                         ]
+    },
+    {
+        "id":  "scene_236",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        108,
+                        68,
+                        66
+                    ],
+        "sky_bottom":  [
+                           39,
+                           121,
+                           114
+                       ],
+        "ground_color":  [
+                             31,
+                             116,
+                             30
+                         ]
+    },
+    {
+        "id":  "scene_237",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        11,
+                        85,
+                        89
+                    ],
+        "sky_bottom":  [
+                           68,
+                           152,
+                           133
+                       ],
+        "ground_color":  [
+                             42,
+                             129,
+                             47
+                         ]
+    },
+    {
+        "id":  "scene_238",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        24,
+                        102,
+                        112
+                    ],
+        "sky_bottom":  [
+                           97,
+                           183,
+                           152
+                       ],
+        "ground_color":  [
+                             53,
+                             12,
+                             64
+                         ]
+    },
+    {
+        "id":  "scene_239",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        37,
+                        119,
+                        135
+                    ],
+        "sky_bottom":  [
+                           126,
+                           214,
+                           171
+                       ],
+        "ground_color":  [
+                             64,
+                             25,
+                             81
+                         ]
+    },
+    {
+        "id":  "scene_240",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        50,
+                        16,
+                        158
+                    ],
+        "sky_bottom":  [
+                           155,
+                           25,
+                           190
+                       ],
+        "ground_color":  [
+                             75,
+                             38,
+                             98
+                         ]
+    },
+    {
+        "id":  "scene_241",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        63,
+                        33,
+                        1
+                    ],
+        "sky_bottom":  [
+                           184,
+                           56,
+                           209
+                       ],
+        "ground_color":  [
+                             86,
+                             51,
+                             115
+                         ]
+    },
+    {
+        "id":  "scene_242",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        76,
+                        50,
+                        24
+                    ],
+        "sky_bottom":  [
+                           213,
+                           87,
+                           228
+                       ],
+        "ground_color":  [
+                             97,
+                             64,
+                             2
+                         ]
+    },
+    {
+        "id":  "scene_243",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        89,
+                        67,
+                        47
+                    ],
+        "sky_bottom":  [
+                           242,
+                           118,
+                           12
+                       ],
+        "ground_color":  [
+                             108,
+                             77,
+                             19
+                         ]
+    },
+    {
+        "id":  "scene_244",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        102,
+                        84,
+                        70
+                    ],
+        "sky_bottom":  [
+                           16,
+                           149,
+                           31
+                       ],
+        "ground_color":  [
+                             119,
+                             90,
+                             36
+                         ]
+    },
+    {
+        "id":  "scene_245",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        5,
+                        101,
+                        93
+                    ],
+        "sky_bottom":  [
+                           45,
+                           180,
+                           50
+                       ],
+        "ground_color":  [
+                             0,
+                             103,
+                             53
+                         ]
+    },
+    {
+        "id":  "scene_246",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        18,
+                        118,
+                        116
+                    ],
+        "sky_bottom":  [
+                           74,
+                           211,
+                           69
+                       ],
+        "ground_color":  [
+                             11,
+                             116,
+                             70
+                         ]
+    },
+    {
+        "id":  "scene_247",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        31,
+                        15,
+                        139
+                    ],
+        "sky_bottom":  [
+                           103,
+                           22,
+                           88
+                       ],
+        "ground_color":  [
+                             22,
+                             129,
+                             87
+                         ]
+    },
+    {
+        "id":  "scene_248",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        44,
+                        32,
+                        162
+                    ],
+        "sky_bottom":  [
+                           132,
+                           53,
+                           107
+                       ],
+        "ground_color":  [
+                             33,
+                             12,
+                             104
+                         ]
+    },
+    {
+        "id":  "scene_249",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        57,
+                        49,
+                        5
+                    ],
+        "sky_bottom":  [
+                           161,
+                           84,
+                           126
+                       ],
+        "ground_color":  [
+                             44,
+                             25,
+                             121
+                         ]
+    },
+    {
+        "id":  "scene_250",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        70,
+                        66,
+                        28
+                    ],
+        "sky_bottom":  [
+                           190,
+                           115,
+                           145
+                       ],
+        "ground_color":  [
+                             55,
+                             38,
+                             8
+                         ]
+    },
+    {
+        "id":  "scene_251",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        83,
+                        83,
+                        51
+                    ],
+        "sky_bottom":  [
+                           219,
+                           146,
+                           164
+                       ],
+        "ground_color":  [
+                             66,
+                             51,
+                             25
+                         ]
+    },
+    {
+        "id":  "scene_252",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        96,
+                        100,
+                        74
+                    ],
+        "sky_bottom":  [
+                           248,
+                           177,
+                           183
+                       ],
+        "ground_color":  [
+                             77,
+                             64,
+                             42
+                         ]
+    },
+    {
+        "id":  "scene_253",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        109,
+                        117,
+                        97
+                    ],
+        "sky_bottom":  [
+                           22,
+                           208,
+                           202
+                       ],
+        "ground_color":  [
+                             88,
+                             77,
+                             59
+                         ]
+    },
+    {
+        "id":  "scene_254",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        12,
+                        14,
+                        120
+                    ],
+        "sky_bottom":  [
+                           51,
+                           19,
+                           221
+                       ],
+        "ground_color":  [
+                             99,
+                             90,
+                             76
+                         ]
+    },
+    {
+        "id":  "scene_255",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        25,
+                        31,
+                        143
+                    ],
+        "sky_bottom":  [
+                           80,
+                           50,
+                           5
+                       ],
+        "ground_color":  [
+                             110,
+                             103,
+                             93
+                         ]
+    },
+    {
+        "id":  "scene_256",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        38,
+                        48,
+                        166
+                    ],
+        "sky_bottom":  [
+                           109,
+                           81,
+                           24
+                       ],
+        "ground_color":  [
+                             121,
+                             116,
+                             110
+                         ]
+    },
+    {
+        "id":  "scene_257",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        51,
+                        65,
+                        9
+                    ],
+        "sky_bottom":  [
+                           138,
+                           112,
+                           43
+                       ],
+        "ground_color":  [
+                             2,
+                             129,
+                             127
+                         ]
+    },
+    {
+        "id":  "scene_258",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        64,
+                        82,
+                        32
+                    ],
+        "sky_bottom":  [
+                           167,
+                           143,
+                           62
+                       ],
+        "ground_color":  [
+                             13,
+                             12,
+                             14
+                         ]
+    },
+    {
+        "id":  "scene_259",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        77,
+                        99,
+                        55
+                    ],
+        "sky_bottom":  [
+                           196,
+                           174,
+                           81
+                       ],
+        "ground_color":  [
+                             24,
+                             25,
+                             31
+                         ]
+    },
+    {
+        "id":  "scene_260",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        90,
+                        116,
+                        78
+                    ],
+        "sky_bottom":  [
+                           225,
+                           205,
+                           100
+                       ],
+        "ground_color":  [
+                             35,
+                             38,
+                             48
+                         ]
+    },
+    {
+        "id":  "scene_261",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        103,
+                        13,
+                        101
+                    ],
+        "sky_bottom":  [
+                           254,
+                           16,
+                           119
+                       ],
+        "ground_color":  [
+                             46,
+                             51,
+                             65
+                         ]
+    },
+    {
+        "id":  "scene_262",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        6,
+                        30,
+                        124
+                    ],
+        "sky_bottom":  [
+                           28,
+                           47,
+                           138
+                       ],
+        "ground_color":  [
+                             57,
+                             64,
+                             82
+                         ]
+    },
+    {
+        "id":  "scene_263",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        19,
+                        47,
+                        147
+                    ],
+        "sky_bottom":  [
+                           57,
+                           78,
+                           157
+                       ],
+        "ground_color":  [
+                             68,
+                             77,
+                             99
+                         ]
+    },
+    {
+        "id":  "scene_264",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        32,
+                        64,
+                        170
+                    ],
+        "sky_bottom":  [
+                           86,
+                           109,
+                           176
+                       ],
+        "ground_color":  [
+                             79,
+                             90,
+                             116
+                         ]
+    },
+    {
+        "id":  "scene_265",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        45,
+                        81,
+                        13
+                    ],
+        "sky_bottom":  [
+                           115,
+                           140,
+                           195
+                       ],
+        "ground_color":  [
+                             90,
+                             103,
+                             3
+                         ]
+    },
+    {
+        "id":  "scene_266",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        58,
+                        98,
+                        36
+                    ],
+        "sky_bottom":  [
+                           144,
+                           171,
+                           214
+                       ],
+        "ground_color":  [
+                             101,
+                             116,
+                             20
+                         ]
+    },
+    {
+        "id":  "scene_267",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        71,
+                        115,
+                        59
+                    ],
+        "sky_bottom":  [
+                           173,
+                           202,
+                           233
+                       ],
+        "ground_color":  [
+                             112,
+                             129,
+                             37
+                         ]
+    },
+    {
+        "id":  "scene_268",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        84,
+                        12,
+                        82
+                    ],
+        "sky_bottom":  [
+                           202,
+                           13,
+                           17
+                       ],
+        "ground_color":  [
+                             123,
+                             12,
+                             54
+                         ]
+    },
+    {
+        "id":  "scene_269",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        97,
+                        29,
+                        105
+                    ],
+        "sky_bottom":  [
+                           231,
+                           44,
+                           36
+                       ],
+        "ground_color":  [
+                             4,
+                             25,
+                             71
+                         ]
+    },
+    {
+        "id":  "scene_270",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        0,
+                        46,
+                        128
+                    ],
+        "sky_bottom":  [
+                           5,
+                           75,
+                           55
+                       ],
+        "ground_color":  [
+                             15,
+                             38,
+                             88
+                         ]
+    },
+    {
+        "id":  "scene_271",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        13,
+                        63,
+                        151
+                    ],
+        "sky_bottom":  [
+                           34,
+                           106,
+                           74
+                       ],
+        "ground_color":  [
+                             26,
+                             51,
+                             105
+                         ]
+    },
+    {
+        "id":  "scene_272",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        26,
+                        80,
+                        174
+                    ],
+        "sky_bottom":  [
+                           63,
+                           137,
+                           93
+                       ],
+        "ground_color":  [
+                             37,
+                             64,
+                             122
+                         ]
+    },
+    {
+        "id":  "scene_273",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        39,
+                        97,
+                        17
+                    ],
+        "sky_bottom":  [
+                           92,
+                           168,
+                           112
+                       ],
+        "ground_color":  [
+                             48,
+                             77,
+                             9
+                         ]
+    },
+    {
+        "id":  "scene_274",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        52,
+                        114,
+                        40
+                    ],
+        "sky_bottom":  [
+                           121,
+                           199,
+                           131
+                       ],
+        "ground_color":  [
+                             59,
+                             90,
+                             26
+                         ]
+    },
+    {
+        "id":  "scene_275",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        65,
+                        11,
+                        63
+                    ],
+        "sky_bottom":  [
+                           150,
+                           10,
+                           150
+                       ],
+        "ground_color":  [
+                             70,
+                             103,
+                             43
+                         ]
+    },
+    {
+        "id":  "scene_276",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        78,
+                        28,
+                        86
+                    ],
+        "sky_bottom":  [
+                           179,
+                           41,
+                           169
+                       ],
+        "ground_color":  [
+                             81,
+                             116,
+                             60
+                         ]
+    },
+    {
+        "id":  "scene_277",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        91,
+                        45,
+                        109
+                    ],
+        "sky_bottom":  [
+                           208,
+                           72,
+                           188
+                       ],
+        "ground_color":  [
+                             92,
+                             129,
+                             77
+                         ]
+    },
+    {
+        "id":  "scene_278",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        104,
+                        62,
+                        132
+                    ],
+        "sky_bottom":  [
+                           237,
+                           103,
+                           207
+                       ],
+        "ground_color":  [
+                             103,
+                             12,
+                             94
+                         ]
+    },
+    {
+        "id":  "scene_279",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        7,
+                        79,
+                        155
+                    ],
+        "sky_bottom":  [
+                           11,
+                           134,
+                           226
+                       ],
+        "ground_color":  [
+                             114,
+                             25,
+                             111
+                         ]
+    },
+    {
+        "id":  "scene_280",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        20,
+                        96,
+                        178
+                    ],
+        "sky_bottom":  [
+                           40,
+                           165,
+                           10
+                       ],
+        "ground_color":  [
+                             125,
+                             38,
+                             128
+                         ]
+    },
+    {
+        "id":  "scene_281",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        33,
+                        113,
+                        21
+                    ],
+        "sky_bottom":  [
+                           69,
+                           196,
+                           29
+                       ],
+        "ground_color":  [
+                             6,
+                             51,
+                             15
+                         ]
+    },
+    {
+        "id":  "scene_282",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        46,
+                        10,
+                        44
+                    ],
+        "sky_bottom":  [
+                           98,
+                           7,
+                           48
+                       ],
+        "ground_color":  [
+                             17,
+                             64,
+                             32
+                         ]
+    },
+    {
+        "id":  "scene_283",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        59,
+                        27,
+                        67
+                    ],
+        "sky_bottom":  [
+                           127,
+                           38,
+                           67
+                       ],
+        "ground_color":  [
+                             28,
+                             77,
+                             49
+                         ]
+    },
+    {
+        "id":  "scene_284",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        72,
+                        44,
+                        90
+                    ],
+        "sky_bottom":  [
+                           156,
+                           69,
+                           86
+                       ],
+        "ground_color":  [
+                             39,
+                             90,
+                             66
+                         ]
+    },
+    {
+        "id":  "scene_285",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        85,
+                        61,
+                        113
+                    ],
+        "sky_bottom":  [
+                           185,
+                           100,
+                           105
+                       ],
+        "ground_color":  [
+                             50,
+                             103,
+                             83
+                         ]
+    },
+    {
+        "id":  "scene_286",
+        "theme":  "Cidade",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        98,
+                        78,
+                        136
+                    ],
+        "sky_bottom":  [
+                           214,
+                           131,
+                           124
+                       ],
+        "ground_color":  [
+                             61,
+                             116,
+                             100
+                         ]
+    },
+    {
+        "id":  "scene_287",
+        "theme":  "Montanha",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        1,
+                        95,
+                        159
+                    ],
+        "sky_bottom":  [
+                           243,
+                           162,
+                           143
+                       ],
+        "ground_color":  [
+                             72,
+                             129,
+                             117
+                         ]
+    },
+    {
+        "id":  "scene_288",
+        "theme":  "Deserto",
+        "time_of_day":  "Noite",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        14,
+                        112,
+                        2
+                    ],
+        "sky_bottom":  [
+                           17,
+                           193,
+                           162
+                       ],
+        "ground_color":  [
+                             83,
+                             12,
+                             4
+                         ]
+    },
+    {
+        "id":  "scene_289",
+        "theme":  "Neve",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        27,
+                        9,
+                        25
+                    ],
+        "sky_bottom":  [
+                           46,
+                           4,
+                           181
+                       ],
+        "ground_color":  [
+                             94,
+                             25,
+                             21
+                         ]
+    },
+    {
+        "id":  "scene_290",
+        "theme":  "Floresta",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        40,
+                        26,
+                        48
+                    ],
+        "sky_bottom":  [
+                           75,
+                           35,
+                           200
+                       ],
+        "ground_color":  [
+                             105,
+                             38,
+                             38
+                         ]
+    },
+    {
+        "id":  "scene_291",
+        "theme":  "Vulcao",
+        "time_of_day":  "Tarde",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        53,
+                        43,
+                        71
+                    ],
+        "sky_bottom":  [
+                           104,
+                           66,
+                           219
+                       ],
+        "ground_color":  [
+                             116,
+                             51,
+                             55
+                         ]
+    },
+    {
+        "id":  "scene_292",
+        "theme":  "Oceano",
+        "time_of_day":  "PorDoSol",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        66,
+                        60,
+                        94
+                    ],
+        "sky_bottom":  [
+                           133,
+                           97,
+                           3
+                       ],
+        "ground_color":  [
+                             127,
+                             64,
+                             72
+                         ]
+    },
+    {
+        "id":  "scene_293",
+        "theme":  "Ruinas",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        79,
+                        77,
+                        117
+                    ],
+        "sky_bottom":  [
+                           162,
+                           128,
+                           22
+                       ],
+        "ground_color":  [
+                             8,
+                             77,
+                             89
+                         ]
+    },
+    {
+        "id":  "scene_294",
+        "theme":  "Arena",
+        "time_of_day":  "Tempestade",
+        "rain":  true,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        92,
+                        94,
+                        140
+                    ],
+        "sky_bottom":  [
+                           191,
+                           159,
+                           41
+                       ],
+        "ground_color":  [
+                             19,
+                             90,
+                             106
+                         ]
+    },
+    {
+        "id":  "scene_295",
+        "theme":  "Cyberpunk",
+        "time_of_day":  "Manha",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        105,
+                        111,
+                        163
+                    ],
+        "sky_bottom":  [
+                           220,
+                           190,
+                           60
+                       ],
+        "ground_color":  [
+                             30,
+                             103,
+                             123
+                         ]
+    },
+    {
+        "id":  "scene_296",
+        "theme":  "Eclipse",
+        "time_of_day":  "Tarde",
+        "rain":  false,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        8,
+                        8,
+                        6
+                    ],
+        "sky_bottom":  [
+                           249,
+                           1,
+                           79
+                       ],
+        "ground_color":  [
+                             41,
+                             116,
+                             10
+                         ]
+    },
+    {
+        "id":  "scene_297",
+        "theme":  "Espaco",
+        "time_of_day":  "PorDoSol",
+        "rain":  true,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        21,
+                        25,
+                        29
+                    ],
+        "sky_bottom":  [
+                           23,
+                           32,
+                           98
+                       ],
+        "ground_color":  [
+                             52,
+                             129,
+                             27
+                         ]
+    },
+    {
+        "id":  "scene_298",
+        "theme":  "Templo",
+        "time_of_day":  "Noite",
+        "rain":  false,
+        "stars":  true,
+        "embers":  false,
+        "sky_top":  [
+                        34,
+                        42,
+                        52
+                    ],
+        "sky_bottom":  [
+                           52,
+                           63,
+                           117
+                       ],
+        "ground_color":  [
+                             63,
+                             12,
+                             44
+                         ]
+    },
+    {
+        "id":  "scene_299",
+        "theme":  "Estadio",
+        "time_of_day":  "Tempestade",
+        "rain":  false,
+        "stars":  false,
+        "embers":  false,
+        "sky_top":  [
+                        47,
+                        59,
+                        75
+                    ],
+        "sky_bottom":  [
+                           81,
+                           94,
+                           136
+                       ],
+        "ground_color":  [
+                             74,
+                             25,
+                             61
+                         ]
+    },
+    {
+        "id":  "scene_300",
+        "theme":  "Dojo",
+        "time_of_day":  "Manha",
+        "rain":  true,
+        "stars":  true,
+        "embers":  true,
+        "sky_top":  [
+                        60,
+                        76,
+                        98
+                    ],
+        "sky_bottom":  [
+                           110,
+                           125,
+                           155
+                       ],
+        "ground_color":  [
+                             85,
+                             38,
+                             78
+                         ]
+    }
+]

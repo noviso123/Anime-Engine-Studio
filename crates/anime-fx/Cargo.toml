@@ -1,0 +1,10 @@
+[package]
+name = "anime-fx"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anime-core = { path = "../anime-core" }
+anime-rig = { path = "../anime-rig" }
+tiny-skia.workspace = true
+serde.workspace = true

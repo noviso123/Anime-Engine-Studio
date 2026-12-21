@@ -1,0 +1,168 @@
+{
+  "title": "Duelo de Anime - Demo",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 6.0,
+  "actors": [
+    {
+      "id": "kaito",
+      "name": "Kaito",
+      "style": "AnimeShonen",
+      "x": 280.0,
+      "facing": 1.0,
+      "has_cape": true,
+      "dsp": {
+        "pitch_ratio": 1.06,
+        "drive": 0.05,
+        "echo_delay_ms": 45.0,
+        "echo_mix": 0.12,
+        "gain": 1.0
+      },
+      "primary_color": [
+        230,
+        75,
+        45
+      ],
+      "secondary_color": [
+        35,
+        55,
+        110
+      ],
+      "hair_color": [
+        28,
+        32,
+        54
+      ],
+      "skin_color": [
+        245,
+        206,
+        178
+      ],
+      "aura_color": [
+        80,
+        195,
+        255
+      ]
+    },
+    {
+      "id": "ren",
+      "name": "Ren",
+      "style": "Cartoon2D",
+      "x": 980.0,
+      "facing": -1.0,
+      "has_cape": false,
+      "dsp": {
+        "pitch_ratio": 0.86,
+        "drive": 0.12,
+        "echo_delay_ms": 60.0,
+        "echo_mix": 0.16,
+        "gain": 1.0
+      },
+      "primary_color": [
+        70,
+        165,
+        235
+      ],
+      "secondary_color": [
+        45,
+        65,
+        110
+      ],
+      "hair_color": [
+        65,
+        42,
+        24
+      ],
+      "skin_color": [
+        255,
+        217,
+        65
+      ],
+      "aura_color": [
+        255,
+        215,
+        70
+      ]
+    }
+  ],
+  "events": [
+    {
+      "time": 0.1,
+      "actor": "kaito",
+      "action": "PowerUp",
+      "move_vx": 0.0,
+      "say": "Agora vamos ver o poder real!",
+      "wav_path": "voices/kaito_fala.wav",
+      "sfx": "PowerAura",
+      "speed_lines": 0.55,
+      "impact_flash": null
+    },
+    {
+      "time": 1.6,
+      "actor": "kaito",
+      "action": "Run",
+      "move_vx": 360.0,
+      "say": null,
+      "wav_path": null,
+      "sfx": "Whoosh",
+      "speed_lines": 0.85,
+      "impact_flash": null
+    },
+    {
+      "time": 2.3,
+      "actor": "ren",
+      "action": "Walk",
+      "move_vx": -140.0,
+      "say": "Nada mal!",
+      "wav_path": "voices/ren_fala.wav",
+      "sfx": "Footstep",
+      "speed_lines": null,
+      "impact_flash": null
+    },
+    {
+      "time": 3.1,
+      "actor": "kaito",
+      "action": "Punch",
+      "move_vx": 40.0,
+      "say": null,
+      "wav_path": null,
+      "sfx": "PunchImpact",
+      "speed_lines": 1.0,
+      "impact_flash": 0.95
+    },
+    {
+      "time": 3.3,
+      "actor": "ren",
+      "action": "HitReact",
+      "move_vx": 260.0,
+      "say": null,
+      "wav_path": null,
+      "sfx": "Explosion",
+      "speed_lines": 0.4,
+      "impact_flash": null
+    },
+    {
+      "time": 4.1,
+      "actor": "kaito",
+      "action": "Jump",
+      "move_vx": -110.0,
+      "say": null,
+      "wav_path": null,
+      "sfx": "Whoosh",
+      "speed_lines": null,
+      "impact_flash": null
+    },
+    {
+      "time": 4.9,
+      "actor": "ren",
+      "action": "Idle",
+      "move_vx": 0.0,
+      "say": null,
+      "wav_path": null,
+      "sfx": null,
+      "speed_lines": null,
+      "impact_flash": null
+    }
+  ]
+}

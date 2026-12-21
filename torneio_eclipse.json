@@ -1,0 +1,64 @@
+{
+  "title": "Torneio do Eclipse - Sora vs Kira vs Vex",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 10.0,
+  "actors": [
+    {
+      "id": "sora",
+      "name": "Sora",
+      "style": "AnimeShonen",
+      "x": 220.0,
+      "facing": 1.0,
+      "has_cape": true,
+      "dsp": { "pitch_ratio": 1.02, "drive": 0.03, "echo_delay_ms": 35.0, "echo_mix": 0.09, "gain": 1.0 },
+      "primary_color": [250, 185, 45],
+      "secondary_color": [36, 42, 68],
+      "hair_color": [22, 24, 34],
+      "skin_color": [244, 204, 176],
+      "aura_color": [255, 215, 70],
+      "sprite_dir": null
+    },
+    {
+      "id": "kira",
+      "name": "Kira",
+      "style": "AnimeShonen",
+      "x": 640.0,
+      "facing": -1.0,
+      "has_cape": false,
+      "dsp": { "pitch_ratio": 1.0, "drive": 0.02, "echo_delay_ms": 30.0, "echo_mix": 0.08, "gain": 1.0 },
+      "primary_color": [155, 65, 225],
+      "secondary_color": [28, 28, 44],
+      "hair_color": [232, 218, 255],
+      "skin_color": [248, 214, 194],
+      "aura_color": [190, 95, 255],
+      "sprite_dir": null
+    },
+    {
+      "id": "vex",
+      "name": "Vex",
+      "style": "Cartoon2D",
+      "x": 1040.0,
+      "facing": -1.0,
+      "has_cape": true,
+      "dsp": { "pitch_ratio": 0.84, "drive": 0.08, "echo_delay_ms": 50.0, "echo_mix": 0.14, "gain": 1.0 },
+      "primary_color": [40, 205, 130],
+      "secondary_color": [24, 48, 42],
+      "hair_color": [30, 32, 38],
+      "skin_color": [240, 200, 172],
+      "aura_color": [60, 255, 170],
+      "sprite_dir": null
+    }
+  ],
+  "events": [
+    { "time": 0.1, "actor": "sora", "action": "PowerUp", "move_vx": 0.0,    "say": "O torneio comeca agora!", "wav_path": "voices/kaito.wav",  "sfx": "PowerAura",   "speed_lines": 0.55, "camera": "CloseUp" },
+    { "time": 2.0, "actor": "kira", "action": "Wave",    "move_vx": 0.0,    "say": "Nao me subestime!",      "wav_path": "voices/sakura.wav", "sfx": "Whoosh",      "camera": "CloseUp" },
+    { "time": 3.8, "actor": "vex",  "action": "Crouch",  "move_vx": 0.0,    "say": "Fique tranquilo.",       "wav_path": "voices/ren.wav",    "sfx": "PowerAura",   "camera": "Wide" },
+    { "time": 5.0, "actor": "sora", "action": "Run",     "move_vx": 360.0,  "sfx": "Whoosh",    "speed_lines": 0.9,  "camera": "Wide" },
+    { "time": 6.1, "actor": "sora", "action": "Punch",   "move_vx": 80.0,   "sfx": "PunchImpact","impact_flash": 0.85,"speed_lines": 1.0, "camera": "ImpactZoom" },
+    { "time": 7.2, "actor": "kira", "action": "Kick",    "move_vx": 120.0,  "sfx": "Explosion", "impact_flash": 0.95,"speed_lines": 1.0, "camera": "ImpactZoom" },
+    { "time": 8.4, "actor": "vex",  "action": "Jump",    "move_vx": -180.0, "sfx": "Whoosh",    "camera": "Wide" },
+    { "time": 9.2, "actor": "sora", "action": "PowerUp", "move_vx": 0.0,    "sfx": "PowerAura", "camera": "Wide" }
+  ]
+}

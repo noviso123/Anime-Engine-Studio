@@ -1,0 +1,17 @@
+[package]
+name = "anime-studio"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anime-core = { path = "../anime-core" }
+anime-rig = { path = "../anime-rig" }
+anime-fx = { path = "../anime-fx" }
+anime-audio = { path = "../anime-audio" }
+anime-render = { path = "../anime-render" }
+clap.workspace = true
+eframe.workspace = true
+egui.workspace = true
+anyhow.workspace = true
+serde_json.workspace = true
+tiny-skia.workspace = true

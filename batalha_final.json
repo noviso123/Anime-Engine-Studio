@@ -1,0 +1,50 @@
+{
+  "title": "Batalha Final - Akira vs Ryu",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 10.0,
+  "actors": [
+    {
+      "id": "akira",
+      "name": "Akira",
+      "style": "AnimeShonen",
+      "x": 260.0,
+      "facing": 1.0,
+      "has_cape": true,
+      "dsp": { "pitch_ratio": 1.04, "drive": 0.04, "echo_delay_ms": 40.0, "echo_mix": 0.10, "gain": 1.0 },
+      "primary_color": [22, 165, 195],
+      "secondary_color": [25, 38, 62],
+      "hair_color": [18, 24, 38],
+      "skin_color": [242, 200, 174],
+      "aura_color": [60, 235, 255],
+      "sprite_dir": null
+    },
+    {
+      "id": "ryu",
+      "name": "Ryu",
+      "style": "AnimeShonen",
+      "x": 1010.0,
+      "facing": -1.0,
+      "has_cape": true,
+      "dsp": { "pitch_ratio": 0.88, "drive": 0.08, "echo_delay_ms": 55.0, "echo_mix": 0.14, "gain": 1.0 },
+      "primary_color": [215, 55, 55],
+      "secondary_color": [32, 28, 38],
+      "hair_color": [235, 235, 245],
+      "skin_color": [236, 198, 176],
+      "aura_color": [255, 95, 70],
+      "sprite_dir": null
+    }
+  ],
+  "events": [
+    { "time": 0.1, "actor": "akira", "action": "Sit",     "move_vx": 0.0,    "say": "Chegou a hora.",             "wav_path": "voices/kaito.wav",  "sfx": "PowerAura",   "camera": "CloseUp" },
+    { "time": 1.4, "actor": "ryu",   "action": "Wave",    "move_vx": 0.0,    "say": "Mostre do que e capaz!",     "wav_path": "voices/ren.wav",    "sfx": "Whoosh",      "camera": "CloseUp" },
+    { "time": 2.6, "actor": "akira", "action": "Crouch",  "move_vx": 0.0,    "sfx": "PowerAura", "speed_lines": 0.55, "camera": "Wide" },
+    { "time": 3.3, "actor": "akira", "action": "Run",     "move_vx": 390.0,  "sfx": "Whoosh",    "speed_lines": 0.9,  "camera": "Wide" },
+    { "time": 4.2, "actor": "ryu",   "action": "PowerUp", "move_vx": 0.0,    "sfx": "PowerAura", "speed_lines": 0.75, "camera": "CloseUp" },
+    { "time": 5.2, "actor": "akira", "action": "Punch",   "move_vx": 60.0,   "sfx": "PunchImpact","impact_flash": 0.8, "speed_lines": 1.0, "camera": "ImpactZoom" },
+    { "time": 6.4, "actor": "ryu",   "action": "Dodge",   "move_vx": -180.0, "sfx": "Whoosh",    "camera": "Wide" },
+    { "time": 7.3, "actor": "akira", "action": "Kick",    "move_vx": 150.0,  "sfx": "Explosion", "impact_flash": 0.95,"speed_lines": 1.0, "camera": "ImpactZoom" },
+    { "time": 8.6, "actor": "akira", "action": "PowerUp", "move_vx": 0.0,    "sfx": "PowerAura", "camera": "Wide" }
+  ]
+}

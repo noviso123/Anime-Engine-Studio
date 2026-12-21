@@ -1,0 +1,6402 @@
+[
+    {
+        "id":  "anim_001",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_002",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_003",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_004",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_005",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_006",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_007",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_008",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_009",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_010",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_011",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_012",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_013",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_014",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_015",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_016",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_017",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_018",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_019",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_020",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_021",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_022",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_023",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_024",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_025",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_026",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_027",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_028",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_029",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_030",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_031",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_032",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_033",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_034",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_035",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_036",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_037",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_038",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_039",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_040",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_041",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_042",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_043",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_044",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_045",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_046",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_047",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_048",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_049",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_050",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_051",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_052",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_053",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_054",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_055",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_056",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_057",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_058",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_059",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_060",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_061",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_062",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_063",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_064",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_065",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_066",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_067",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_068",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_069",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_070",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_071",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_072",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_073",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_074",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_075",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_076",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_077",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_078",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_079",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_080",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_081",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_082",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_083",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_084",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_085",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_086",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_087",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_088",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_089",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_090",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_091",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_092",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_093",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_094",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_095",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_096",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_097",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_098",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_099",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_100",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_101",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_102",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_103",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_104",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_105",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_106",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_107",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_108",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_109",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_110",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_111",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_112",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_113",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_114",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_115",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_116",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_117",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_118",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_119",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_120",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_121",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_122",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_123",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_124",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_125",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_126",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_127",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_128",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_129",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_130",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_131",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_132",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_133",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_134",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_135",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_136",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_137",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_138",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_139",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_140",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_141",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_142",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_143",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_144",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_145",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_146",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_147",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_148",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_149",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_150",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_151",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_152",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_153",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_154",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_155",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_156",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_157",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_158",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_159",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_160",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_161",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_162",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_163",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_164",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_165",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_166",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_167",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_168",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_169",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_170",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_171",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_172",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_173",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_174",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_175",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_176",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_177",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_178",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_179",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_180",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_181",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_182",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_183",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_184",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_185",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_186",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_187",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_188",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_189",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_190",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_191",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_192",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_193",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_194",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_195",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_196",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_197",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_198",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_199",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_200",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_201",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_202",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_203",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_204",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_205",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_206",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_207",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_208",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_209",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_210",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_211",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_212",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_213",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_214",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_215",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_216",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_217",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_218",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_219",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_220",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_221",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_222",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_223",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_224",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_225",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_226",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_227",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_228",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_229",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_230",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_231",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_232",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_233",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_234",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_235",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_236",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_237",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_238",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_239",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_240",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_241",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_242",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_243",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_244",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_245",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_246",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_247",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_248",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_249",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_250",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_251",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_252",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_253",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_254",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_255",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_256",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_257",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_258",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_259",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_260",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_261",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_262",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_263",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_264",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_265",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_266",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_267",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_268",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_269",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_270",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_271",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_272",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_273",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_274",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_275",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_276",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_277",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_278",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_279",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_280",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_281",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_282",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_283",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_284",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_285",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_286",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_287",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_288",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_289",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_290",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_291",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_292",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_293",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_294",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_295",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_296",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_297",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_298",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_299",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_300",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_301",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_302",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_303",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_304",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_305",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_306",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_307",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_308",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_309",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_310",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_311",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_312",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_313",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_314",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_315",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_316",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_317",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_318",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_319",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_320",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_321",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_322",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_323",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_324",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_325",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_326",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_327",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_328",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_329",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_330",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_331",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_332",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_333",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_334",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_335",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_336",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_337",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_338",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_339",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_340",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_341",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_342",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_343",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_344",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_345",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_346",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_347",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_348",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_349",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_350",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_351",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_352",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_353",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_354",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_355",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_356",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_357",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_358",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_359",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_360",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_361",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_362",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_363",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_364",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_365",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_366",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_367",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_368",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_369",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_370",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_371",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_372",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_373",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_374",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_375",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_376",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_377",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_378",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_379",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_380",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_381",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_382",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_383",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_384",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_385",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_386",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_387",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_388",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_389",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_390",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_391",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_392",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_393",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_394",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_395",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_396",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_397",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_398",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_399",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_400",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_401",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_402",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_403",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_404",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_405",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_406",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_407",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_408",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_409",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_410",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_411",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_412",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_413",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_414",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_415",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_416",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_417",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_418",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_419",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_420",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_421",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_422",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_423",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_424",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_425",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_426",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_427",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_428",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_429",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_430",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_431",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_432",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_433",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_434",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_435",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_436",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_437",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_438",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_439",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_440",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_441",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_442",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_443",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_444",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_445",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_446",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_447",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_448",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_449",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_450",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_451",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_452",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_453",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_454",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_455",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_456",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_457",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_458",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_459",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_460",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_461",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_462",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_463",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_464",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_465",
+        "action":  "Sit",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_466",
+        "action":  "Wave",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_467",
+        "action":  "Crouch",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_468",
+        "action":  "Idle",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_469",
+        "action":  "Walk",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_470",
+        "action":  "Run",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_471",
+        "action":  "Jump",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_472",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_473",
+        "action":  "Kick",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_474",
+        "action":  "Dodge",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_475",
+        "action":  "HitReact",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_476",
+        "action":  "PowerUp",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_477",
+        "action":  "Sit",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_478",
+        "action":  "Wave",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_479",
+        "action":  "Crouch",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_480",
+        "action":  "Idle",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_481",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_482",
+        "action":  "Run",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_483",
+        "action":  "Jump",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_484",
+        "action":  "Punch",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_485",
+        "action":  "Kick",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_486",
+        "action":  "Dodge",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_487",
+        "action":  "HitReact",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_488",
+        "action":  "PowerUp",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_489",
+        "action":  "Sit",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_490",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_491",
+        "action":  "Crouch",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_492",
+        "action":  "Idle",
+        "move_vx":  190,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_493",
+        "action":  "Walk",
+        "move_vx":  285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_494",
+        "action":  "Run",
+        "move_vx":  380,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_495",
+        "action":  "Jump",
+        "move_vx":  -380,
+        "camera":  "Wide",
+        "speed_lines":  0.6,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_496",
+        "action":  "Punch",
+        "move_vx":  -285,
+        "camera":  "CloseUp",
+        "speed_lines":  0.8,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_497",
+        "action":  "Kick",
+        "move_vx":  -190,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_498",
+        "action":  "Dodge",
+        "move_vx":  -95,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_499",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.2,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_500",
+        "action":  "PowerUp",
+        "move_vx":  95,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.4,
+        "impact_flash":  0.85
+    },
+    {
+        "id":  "anim_501",
+        "action":  "Sit",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_502",
+        "action":  "Wave",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_503",
+        "action":  "Crouch",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_504",
+        "action":  "Idle",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_505",
+        "action":  "Walk",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_506",
+        "action":  "Run",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_507",
+        "action":  "Jump",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_508",
+        "action":  "Punch",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_509",
+        "action":  "Kick",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_510",
+        "action":  "Dodge",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_511",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_512",
+        "action":  "PowerUp",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_513",
+        "action":  "Sit",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_514",
+        "action":  "Wave",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_515",
+        "action":  "Crouch",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_516",
+        "action":  "Idle",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_517",
+        "action":  "Walk",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_518",
+        "action":  "Run",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_519",
+        "action":  "Jump",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_520",
+        "action":  "Punch",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_521",
+        "action":  "Kick",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_522",
+        "action":  "Dodge",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_523",
+        "action":  "HitReact",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_524",
+        "action":  "PowerUp",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_525",
+        "action":  "Sit",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_526",
+        "action":  "Wave",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_527",
+        "action":  "Crouch",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_528",
+        "action":  "Idle",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_529",
+        "action":  "Walk",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_530",
+        "action":  "Run",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_531",
+        "action":  "Jump",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_532",
+        "action":  "Punch",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_533",
+        "action":  "Kick",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_534",
+        "action":  "Dodge",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_535",
+        "action":  "HitReact",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_536",
+        "action":  "PowerUp",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_537",
+        "action":  "Sit",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_538",
+        "action":  "Wave",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_539",
+        "action":  "Crouch",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_540",
+        "action":  "Idle",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_541",
+        "action":  "Walk",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_542",
+        "action":  "Run",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_543",
+        "action":  "Jump",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_544",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_545",
+        "action":  "Kick",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_546",
+        "action":  "Dodge",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_547",
+        "action":  "HitReact",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_548",
+        "action":  "PowerUp",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_549",
+        "action":  "Sit",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_550",
+        "action":  "Wave",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_551",
+        "action":  "Crouch",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_552",
+        "action":  "Idle",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_553",
+        "action":  "Walk",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_554",
+        "action":  "Run",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_555",
+        "action":  "Jump",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_556",
+        "action":  "Punch",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_557",
+        "action":  "Kick",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_558",
+        "action":  "Dodge",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_559",
+        "action":  "HitReact",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_560",
+        "action":  "PowerUp",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_561",
+        "action":  "Sit",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_562",
+        "action":  "Wave",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_563",
+        "action":  "Crouch",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_564",
+        "action":  "Idle",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_565",
+        "action":  "Walk",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_566",
+        "action":  "Run",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_567",
+        "action":  "Jump",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_568",
+        "action":  "Punch",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_569",
+        "action":  "Kick",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_570",
+        "action":  "Dodge",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_571",
+        "action":  "HitReact",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_572",
+        "action":  "PowerUp",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_573",
+        "action":  "Sit",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_574",
+        "action":  "Wave",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_575",
+        "action":  "Crouch",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_576",
+        "action":  "Idle",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_577",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_578",
+        "action":  "Run",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_579",
+        "action":  "Jump",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_580",
+        "action":  "Punch",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_581",
+        "action":  "Kick",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_582",
+        "action":  "Dodge",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_583",
+        "action":  "HitReact",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_584",
+        "action":  "PowerUp",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_585",
+        "action":  "Sit",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_586",
+        "action":  "Wave",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_587",
+        "action":  "Crouch",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_588",
+        "action":  "Idle",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_589",
+        "action":  "Walk",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_590",
+        "action":  "Run",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_591",
+        "action":  "Jump",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_592",
+        "action":  "Punch",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_593",
+        "action":  "Kick",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_594",
+        "action":  "Dodge",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_595",
+        "action":  "HitReact",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_596",
+        "action":  "PowerUp",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_597",
+        "action":  "Sit",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_598",
+        "action":  "Wave",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_599",
+        "action":  "Crouch",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_600",
+        "action":  "Idle",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_601",
+        "action":  "Walk",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_602",
+        "action":  "Run",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_603",
+        "action":  "Jump",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_604",
+        "action":  "Punch",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_605",
+        "action":  "Kick",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_606",
+        "action":  "Dodge",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_607",
+        "action":  "HitReact",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_608",
+        "action":  "PowerUp",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_609",
+        "action":  "Sit",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_610",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_611",
+        "action":  "Crouch",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_612",
+        "action":  "Idle",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_613",
+        "action":  "Walk",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_614",
+        "action":  "Run",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_615",
+        "action":  "Jump",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_616",
+        "action":  "Punch",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_617",
+        "action":  "Kick",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_618",
+        "action":  "Dodge",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_619",
+        "action":  "HitReact",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_620",
+        "action":  "PowerUp",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_621",
+        "action":  "Sit",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_622",
+        "action":  "Wave",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_623",
+        "action":  "Crouch",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_624",
+        "action":  "Idle",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_625",
+        "action":  "Walk",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_626",
+        "action":  "Run",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_627",
+        "action":  "Jump",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_628",
+        "action":  "Punch",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_629",
+        "action":  "Kick",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_630",
+        "action":  "Dodge",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_631",
+        "action":  "HitReact",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_632",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_633",
+        "action":  "Sit",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_634",
+        "action":  "Wave",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_635",
+        "action":  "Crouch",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_636",
+        "action":  "Idle",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_637",
+        "action":  "Walk",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_638",
+        "action":  "Run",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_639",
+        "action":  "Jump",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_640",
+        "action":  "Punch",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_641",
+        "action":  "Kick",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_642",
+        "action":  "Dodge",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_643",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_644",
+        "action":  "PowerUp",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_645",
+        "action":  "Sit",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_646",
+        "action":  "Wave",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_647",
+        "action":  "Crouch",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_648",
+        "action":  "Idle",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_649",
+        "action":  "Walk",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_650",
+        "action":  "Run",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_651",
+        "action":  "Jump",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_652",
+        "action":  "Punch",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_653",
+        "action":  "Kick",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_654",
+        "action":  "Dodge",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_655",
+        "action":  "HitReact",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_656",
+        "action":  "PowerUp",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_657",
+        "action":  "Sit",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_658",
+        "action":  "Wave",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_659",
+        "action":  "Crouch",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_660",
+        "action":  "Idle",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_661",
+        "action":  "Walk",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_662",
+        "action":  "Run",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_663",
+        "action":  "Jump",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_664",
+        "action":  "Punch",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_665",
+        "action":  "Kick",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_666",
+        "action":  "Dodge",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_667",
+        "action":  "HitReact",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_668",
+        "action":  "PowerUp",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_669",
+        "action":  "Sit",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_670",
+        "action":  "Wave",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_671",
+        "action":  "Crouch",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_672",
+        "action":  "Idle",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_673",
+        "action":  "Walk",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_674",
+        "action":  "Run",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_675",
+        "action":  "Jump",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_676",
+        "action":  "Punch",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_677",
+        "action":  "Kick",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_678",
+        "action":  "Dodge",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_679",
+        "action":  "HitReact",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_680",
+        "action":  "PowerUp",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_681",
+        "action":  "Sit",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_682",
+        "action":  "Wave",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_683",
+        "action":  "Crouch",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_684",
+        "action":  "Idle",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_685",
+        "action":  "Walk",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_686",
+        "action":  "Run",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_687",
+        "action":  "Jump",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_688",
+        "action":  "Punch",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_689",
+        "action":  "Kick",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_690",
+        "action":  "Dodge",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_691",
+        "action":  "HitReact",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_692",
+        "action":  "PowerUp",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_693",
+        "action":  "Sit",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_694",
+        "action":  "Wave",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_695",
+        "action":  "Crouch",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_696",
+        "action":  "Idle",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_697",
+        "action":  "Walk",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_698",
+        "action":  "Run",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_699",
+        "action":  "Jump",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_700",
+        "action":  "Punch",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_701",
+        "action":  "Kick",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_702",
+        "action":  "Dodge",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_703",
+        "action":  "HitReact",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_704",
+        "action":  "PowerUp",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_705",
+        "action":  "Sit",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_706",
+        "action":  "Wave",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_707",
+        "action":  "Crouch",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_708",
+        "action":  "Idle",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_709",
+        "action":  "Walk",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_710",
+        "action":  "Run",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_711",
+        "action":  "Jump",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_712",
+        "action":  "Punch",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_713",
+        "action":  "Kick",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_714",
+        "action":  "Dodge",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_715",
+        "action":  "HitReact",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_716",
+        "action":  "PowerUp",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_717",
+        "action":  "Sit",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_718",
+        "action":  "Wave",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_719",
+        "action":  "Crouch",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_720",
+        "action":  "Idle",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_721",
+        "action":  "Walk",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_722",
+        "action":  "Run",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_723",
+        "action":  "Jump",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_724",
+        "action":  "Punch",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_725",
+        "action":  "Kick",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_726",
+        "action":  "Dodge",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_727",
+        "action":  "HitReact",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_728",
+        "action":  "PowerUp",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_729",
+        "action":  "Sit",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_730",
+        "action":  "Wave",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_731",
+        "action":  "Crouch",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_732",
+        "action":  "Idle",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_733",
+        "action":  "Walk",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_734",
+        "action":  "Run",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_735",
+        "action":  "Jump",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_736",
+        "action":  "Punch",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_737",
+        "action":  "Kick",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_738",
+        "action":  "Dodge",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_739",
+        "action":  "HitReact",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_740",
+        "action":  "PowerUp",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_741",
+        "action":  "Sit",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_742",
+        "action":  "Wave",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_743",
+        "action":  "Crouch",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_744",
+        "action":  "Idle",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_745",
+        "action":  "Walk",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_746",
+        "action":  "Run",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_747",
+        "action":  "Jump",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_748",
+        "action":  "Punch",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_749",
+        "action":  "Kick",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_750",
+        "action":  "Dodge",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_751",
+        "action":  "HitReact",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_752",
+        "action":  "PowerUp",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_753",
+        "action":  "Sit",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_754",
+        "action":  "Wave",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_755",
+        "action":  "Crouch",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_756",
+        "action":  "Idle",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_757",
+        "action":  "Walk",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_758",
+        "action":  "Run",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_759",
+        "action":  "Jump",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_760",
+        "action":  "Punch",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_761",
+        "action":  "Kick",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_762",
+        "action":  "Dodge",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_763",
+        "action":  "HitReact",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_764",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_765",
+        "action":  "Sit",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_766",
+        "action":  "Wave",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_767",
+        "action":  "Crouch",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_768",
+        "action":  "Idle",
+        "move_vx":  340,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_769",
+        "action":  "Walk",
+        "move_vx":  425,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_770",
+        "action":  "Run",
+        "move_vx":  -425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_771",
+        "action":  "Jump",
+        "move_vx":  -340,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_772",
+        "action":  "Punch",
+        "move_vx":  -255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_773",
+        "action":  "Kick",
+        "move_vx":  -170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_774",
+        "action":  "Dodge",
+        "move_vx":  -85,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_775",
+        "action":  "HitReact",
+        "move_vx":  0,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_776",
+        "action":  "PowerUp",
+        "move_vx":  85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_777",
+        "action":  "Sit",
+        "move_vx":  170,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_778",
+        "action":  "Wave",
+        "move_vx":  255,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_779",
+        "action":  "Crouch",
+        "move_vx":  340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_780",
+        "action":  "Idle",
+        "move_vx":  425,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_781",
+        "action":  "Walk",
+        "move_vx":  -425,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_782",
+        "action":  "Run",
+        "move_vx":  -340,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_783",
+        "action":  "Jump",
+        "move_vx":  -255,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_784",
+        "action":  "Punch",
+        "move_vx":  -170,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_785",
+        "action":  "Kick",
+        "move_vx":  -85,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_786",
+        "action":  "Dodge",
+        "move_vx":  0,
+        "camera":  "Wide",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_787",
+        "action":  "HitReact",
+        "move_vx":  85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_788",
+        "action":  "PowerUp",
+        "move_vx":  170,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.75,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_789",
+        "action":  "Sit",
+        "move_vx":  255,
+        "camera":  "Wide",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_790",
+        "action":  "Wave",
+        "move_vx":  340,
+        "camera":  "CloseUp",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_791",
+        "action":  "Crouch",
+        "move_vx":  425,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.25,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_792",
+        "action":  "Idle",
+        "move_vx":  -425,
+        "camera":  "Wide",
+        "speed_lines":  0.5,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_793",
+        "action":  "Walk",
+        "move_vx":  -340,
+        "camera":  "CloseUp",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_794",
+        "action":  "Run",
+        "move_vx":  -255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_795",
+        "action":  "Jump",
+        "move_vx":  -170,
+        "camera":  "Wide",
+        "speed_lines":  0,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_796",
+        "action":  "Punch",
+        "move_vx":  -85,
+        "camera":  "CloseUp",
+        "speed_lines":  0.25,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_797",
+        "action":  "Kick",
+        "move_vx":  0,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.5,
+        "impact_flash":  0.9
+    },
+    {
+        "id":  "anim_798",
+        "action":  "Dodge",
+        "move_vx":  85,
+        "camera":  "Wide",
+        "speed_lines":  0.75,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_799",
+        "action":  "HitReact",
+        "move_vx":  170,
+        "camera":  "CloseUp",
+        "speed_lines":  1,
+        "impact_flash":  0
+    },
+    {
+        "id":  "anim_800",
+        "action":  "PowerUp",
+        "move_vx":  255,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0,
+        "impact_flash":  0.9
+    }
+]

@@ -1,0 +1,8 @@
+[package]
+name = "anime-rig"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anime-core = { path = "../anime-core" }
+serde.workspace = true

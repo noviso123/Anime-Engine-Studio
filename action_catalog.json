@@ -1,0 +1,939 @@
+[
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "idle_respira",
+        "action":  "Idle",
+        "sfx":  null
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "idle_alerta",
+        "action":  "Crouch",
+        "sfx":  null
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  90,
+        "id":  "andar_calmo",
+        "action":  "Walk",
+        "sfx":  "Footstep"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  135,
+        "id":  "andar_firme",
+        "action":  "Walk",
+        "sfx":  "Footstep"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  -95,
+        "id":  "andar_recuo",
+        "action":  "Walk",
+        "sfx":  "Footstep"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  260,
+        "id":  "correr_normal",
+        "action":  "Run",
+        "sfx":  "Whoosh"
+    },
+    {
+        "id":  "correr_sprint",
+        "move_vx":  380,
+        "action":  "Run",
+        "speed_lines":  0.75,
+        "sfx":  "Whoosh",
+        "camera":  "Wide"
+    },
+    {
+        "id":  "correr_fuga",
+        "move_vx":  -320,
+        "action":  "Run",
+        "speed_lines":  0.6,
+        "sfx":  "Whoosh",
+        "camera":  "Wide"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "salto_vertical",
+        "action":  "Jump",
+        "sfx":  "Whoosh"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  220,
+        "id":  "salto_frente",
+        "action":  "Jump",
+        "sfx":  "Whoosh"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  -190,
+        "id":  "salto_tras",
+        "action":  "Jump",
+        "sfx":  "Whoosh"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "agachar_furtivo",
+        "action":  "Crouch",
+        "sfx":  null
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  30,
+        "id":  "soco_jab",
+        "action":  "Punch",
+        "sfx":  "Whoosh"
+    },
+    {
+        "id":  "soco_direto",
+        "move_vx":  75,
+        "impact_flash":  0.7,
+        "action":  "Punch",
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "soco_pesado",
+        "move_vx":  110,
+        "impact_flash":  0.95,
+        "action":  "Punch",
+        "speed_lines":  1,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "soco_investida",
+        "move_vx":  210,
+        "impact_flash":  0.85,
+        "action":  "Punch",
+        "speed_lines":  0.9,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  55,
+        "id":  "soco_combo_1",
+        "action":  "Punch",
+        "sfx":  "Whoosh"
+    },
+    {
+        "camera":  "ImpactZoom",
+        "move_vx":  65,
+        "id":  "soco_combo_2",
+        "action":  "Punch",
+        "sfx":  "PunchImpact"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  40,
+        "id":  "chute_baixo",
+        "action":  "Kick",
+        "sfx":  "Whoosh"
+    },
+    {
+        "id":  "chute_frontal",
+        "move_vx":  90,
+        "impact_flash":  0.8,
+        "action":  "Kick",
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "chute_alto",
+        "move_vx":  120,
+        "impact_flash":  0.9,
+        "action":  "Kick",
+        "speed_lines":  1,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "chute_giratorio",
+        "move_vx":  160,
+        "impact_flash":  0.95,
+        "action":  "Kick",
+        "speed_lines":  1,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "chute_voador",
+        "move_vx":  260,
+        "impact_flash":  0.95,
+        "action":  "Kick",
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "esquiva_rapida",
+        "move_vx":  -140,
+        "action":  "Dodge",
+        "speed_lines":  0.5,
+        "sfx":  "Whoosh",
+        "camera":  "Wide"
+    },
+    {
+        "id":  "esquiva_flash",
+        "move_vx":  -260,
+        "action":  "Dodge",
+        "speed_lines":  0.9,
+        "sfx":  "Whoosh",
+        "camera":  "Wide"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  140,
+        "id":  "esquiva_lateral",
+        "action":  "Dodge",
+        "sfx":  "Whoosh"
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  -120,
+        "id":  "dano_leve",
+        "action":  "HitReact",
+        "sfx":  "PunchImpact"
+    },
+    {
+        "id":  "dano_pesado",
+        "move_vx":  -320,
+        "impact_flash":  0.85,
+        "action":  "HitReact",
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "guarda_baixa",
+        "action":  "Crouch",
+        "sfx":  null
+    },
+    {
+        "id":  "contra_ataque",
+        "move_vx":  140,
+        "impact_flash":  0.9,
+        "action":  "Punch",
+        "speed_lines":  0.95,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "aura_inicio",
+        "move_vx":  0,
+        "action":  "PowerUp",
+        "speed_lines":  0.45,
+        "sfx":  "PowerAura",
+        "camera":  "CloseUp"
+    },
+    {
+        "id":  "aura_maxima",
+        "move_vx":  0,
+        "impact_flash":  0.6,
+        "action":  "PowerUp",
+        "speed_lines":  0.95,
+        "sfx":  "PowerAura",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "despertar_ki",
+        "move_vx":  0,
+        "impact_flash":  0.9,
+        "action":  "PowerUp",
+        "speed_lines":  1,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "carga_chakra",
+        "move_vx":  0,
+        "action":  "Crouch",
+        "speed_lines":  0.6,
+        "sfx":  "PowerAura",
+        "camera":  "CloseUp"
+    },
+    {
+        "id":  "explosao_cosmo",
+        "move_vx":  0,
+        "impact_flash":  0.95,
+        "action":  "PowerUp",
+        "speed_lines":  1,
+        "sfx":  "Explosion",
+        "camera":  "Wide"
+    },
+    {
+        "id":  "investida_energia",
+        "move_vx":  420,
+        "action":  "Run",
+        "speed_lines":  1,
+        "sfx":  "PowerAura",
+        "camera":  "Wide"
+    },
+    {
+        "id":  "golpe_relampago",
+        "move_vx":  340,
+        "impact_flash":  1,
+        "action":  "Punch",
+        "speed_lines":  1,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "meteoro_chute",
+        "move_vx":  320,
+        "impact_flash":  1,
+        "action":  "Kick",
+        "speed_lines":  1,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom"
+    },
+    {
+        "id":  "onda_choque",
+        "move_vx":  0,
+        "impact_flash":  0.8,
+        "action":  "PowerUp",
+        "sfx":  "Explosion",
+        "camera":  "Wide"
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  0,
+        "id":  "postura_batalha",
+        "action":  "Crouch",
+        "sfx":  "Whoosh"
+    },
+    {
+        "id":  "teleporte_avanco",
+        "move_vx":  360,
+        "action":  "Dodge",
+        "speed_lines":  1,
+        "sfx":  "Whoosh",
+        "camera":  "Wide"
+    },
+    {
+        "id":  "teleporte_recuo",
+        "move_vx":  -360,
+        "action":  "Dodge",
+        "speed_lines":  1,
+        "sfx":  "Whoosh",
+        "camera":  "Wide"
+    },
+    {
+        "id":  "salto_cosmo",
+        "move_vx":  160,
+        "action":  "Jump",
+        "speed_lines":  0.7,
+        "sfx":  "PowerAura",
+        "camera":  "Wide"
+    },
+    {
+        "id":  "furia_shonen",
+        "move_vx":  0,
+        "action":  "PowerUp",
+        "speed_lines":  0.95,
+        "sfx":  "Explosion",
+        "camera":  "CloseUp"
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  0,
+        "id":  "energia_calma",
+        "action":  "Sit",
+        "sfx":  "PowerAura"
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  0,
+        "id":  "fala_calma",
+        "action":  "Idle",
+        "sfx":  null
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  0,
+        "id":  "fala_seria",
+        "action":  "Idle",
+        "sfx":  null
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  0,
+        "id":  "fala_sentado",
+        "action":  "Sit",
+        "sfx":  null
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "aceno_ola",
+        "action":  "Wave",
+        "sfx":  null
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  0,
+        "id":  "aceno_tchau",
+        "action":  "Wave",
+        "sfx":  null
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "comemoracao",
+        "action":  "Jump",
+        "sfx":  "Whoosh"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "meditacao",
+        "action":  "Sit",
+        "sfx":  "PowerAura"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "descanso",
+        "action":  "Sit",
+        "sfx":  null
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "ouvindo_atento",
+        "action":  "Idle",
+        "sfx":  null
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  0,
+        "id":  "desafio_rival",
+        "action":  "Wave",
+        "sfx":  "Whoosh"
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  -60,
+        "id":  "surpresa_recuo",
+        "action":  "Dodge",
+        "sfx":  "Whoosh"
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  0,
+        "id":  "alerta_agachado",
+        "action":  "Crouch",
+        "sfx":  null
+    },
+    {
+        "camera":  "CloseUp",
+        "move_vx":  70,
+        "id":  "caminhar_conversa",
+        "action":  "Walk",
+        "sfx":  "Footstep"
+    },
+    {
+        "camera":  "Wide",
+        "move_vx":  0,
+        "id":  "encerramento_ep",
+        "action":  "Wave",
+        "sfx":  null
+    },
+    {
+        "id":  "pose_heroica",
+        "move_vx":  0,
+        "action":  "PowerUp",
+        "speed_lines":  0.4,
+        "sfx":  "PowerAura",
+        "camera":  "Wide"
+    },
+    {
+        "id":  "idle_respira_turbo",
+        "action":  "Idle",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "idle_alerta_turbo",
+        "action":  "Crouch",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "andar_calmo_turbo",
+        "action":  "Walk",
+        "move_vx":  122,
+        "sfx":  "Footstep",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "andar_firme_turbo",
+        "action":  "Walk",
+        "move_vx":  182,
+        "sfx":  "Footstep",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "andar_recuo_turbo",
+        "action":  "Walk",
+        "move_vx":  -128,
+        "sfx":  "Footstep",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "correr_normal_turbo",
+        "action":  "Run",
+        "move_vx":  351,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "correr_sprint_turbo",
+        "action":  "Run",
+        "move_vx":  513,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "correr_fuga_turbo",
+        "action":  "Run",
+        "move_vx":  -432,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "salto_vertical_turbo",
+        "action":  "Jump",
+        "move_vx":  0,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "salto_frente_turbo",
+        "action":  "Jump",
+        "move_vx":  297,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "salto_tras_turbo",
+        "action":  "Jump",
+        "move_vx":  -256,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "agachar_furtivo_turbo",
+        "action":  "Crouch",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "soco_jab_turbo",
+        "action":  "Punch",
+        "move_vx":  40,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "soco_direto_turbo",
+        "action":  "Punch",
+        "move_vx":  101,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "soco_pesado_turbo",
+        "action":  "Punch",
+        "move_vx":  148,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "soco_investida_turbo",
+        "action":  "Punch",
+        "move_vx":  284,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "soco_combo_1_turbo",
+        "action":  "Punch",
+        "move_vx":  74,
+        "sfx":  "Whoosh",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "soco_combo_2_turbo",
+        "action":  "Punch",
+        "move_vx":  88,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "chute_baixo_turbo",
+        "action":  "Kick",
+        "move_vx":  54,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "chute_frontal_turbo",
+        "action":  "Kick",
+        "move_vx":  122,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "chute_alto_turbo",
+        "action":  "Kick",
+        "move_vx":  162,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "chute_giratorio_turbo",
+        "action":  "Kick",
+        "move_vx":  216,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "chute_voador_turbo",
+        "action":  "Kick",
+        "move_vx":  351,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "esquiva_rapida_turbo",
+        "action":  "Dodge",
+        "move_vx":  -189,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "esquiva_flash_turbo",
+        "action":  "Dodge",
+        "move_vx":  -351,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "esquiva_lateral_turbo",
+        "action":  "Dodge",
+        "move_vx":  189,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "dano_leve_turbo",
+        "action":  "HitReact",
+        "move_vx":  -162,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "dano_pesado_turbo",
+        "action":  "HitReact",
+        "move_vx":  -432,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "guarda_baixa_turbo",
+        "action":  "Crouch",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "contra_ataque_turbo",
+        "action":  "Punch",
+        "move_vx":  189,
+        "sfx":  "PunchImpact",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "aura_inicio_turbo",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "sfx":  "PowerAura",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "aura_maxima_turbo",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "sfx":  "PowerAura",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "despertar_ki_turbo",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "carga_chakra_turbo",
+        "action":  "Crouch",
+        "move_vx":  0,
+        "sfx":  "PowerAura",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "explosao_cosmo_turbo",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "sfx":  "Explosion",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "investida_energia_turbo",
+        "action":  "Run",
+        "move_vx":  567,
+        "sfx":  "PowerAura",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "golpe_relampago_turbo",
+        "action":  "Punch",
+        "move_vx":  459,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "meteoro_chute_turbo",
+        "action":  "Kick",
+        "move_vx":  432,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "onda_choque_turbo",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "sfx":  "Explosion",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "postura_batalha_turbo",
+        "action":  "Crouch",
+        "move_vx":  0,
+        "sfx":  "Whoosh",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "teleporte_avanco_turbo",
+        "action":  "Dodge",
+        "move_vx":  486,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "teleporte_recuo_turbo",
+        "action":  "Dodge",
+        "move_vx":  -486,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "salto_cosmo_turbo",
+        "action":  "Jump",
+        "move_vx":  216,
+        "sfx":  "PowerAura",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "furia_shonen_turbo",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "sfx":  "Explosion",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "energia_calma_turbo",
+        "action":  "Sit",
+        "move_vx":  0,
+        "sfx":  "PowerAura",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "fala_calma_turbo",
+        "action":  "Idle",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "fala_seria_turbo",
+        "action":  "Idle",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "fala_sentado_turbo",
+        "action":  "Sit",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "aceno_ola_turbo",
+        "action":  "Wave",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "aceno_tchau_turbo",
+        "action":  "Wave",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "comemoracao_turbo",
+        "action":  "Jump",
+        "move_vx":  0,
+        "sfx":  "Whoosh",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "meditacao_turbo",
+        "action":  "Sit",
+        "move_vx":  0,
+        "sfx":  "PowerAura",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "descanso_turbo",
+        "action":  "Sit",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "ouvindo_atento_turbo",
+        "action":  "Idle",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "desafio_rival_turbo",
+        "action":  "Wave",
+        "move_vx":  0,
+        "sfx":  "Whoosh",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "surpresa_recuo_turbo",
+        "action":  "Dodge",
+        "move_vx":  -81,
+        "sfx":  "Whoosh",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "alerta_agachado_turbo",
+        "action":  "Crouch",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "caminhar_conversa_turbo",
+        "action":  "Walk",
+        "move_vx":  94,
+        "sfx":  "Footstep",
+        "camera":  "ImpactZoom",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "encerramento_ep_turbo",
+        "action":  "Wave",
+        "move_vx":  0,
+        "sfx":  null,
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    },
+    {
+        "id":  "pose_heroica_turbo",
+        "action":  "PowerUp",
+        "move_vx":  0,
+        "sfx":  "PowerAura",
+        "camera":  "CloseUp",
+        "speed_lines":  0.85
+    }
+]
