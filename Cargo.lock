@@ -167,6 +167,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "anime-catalog"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "anime-core"
 version = "0.1.0"
 dependencies = [
@@ -188,6 +197,7 @@ name = "anime-render"
 version = "0.1.0"
 dependencies = [
  "anime-audio",
+ "anime-catalog",
  "anime-core",
  "anime-fx",
  "anime-rig",
@@ -211,6 +221,7 @@ name = "anime-studio"
 version = "0.1.0"
 dependencies = [
  "anime-audio",
+ "anime-catalog",
  "anime-core",
  "anime-fx",
  "anime-render",

@@ -2,6 +2,10 @@
 name = "anime-audio"
 version.workspace = true
 edition.workspace = true
+description = "Áudio procedural do Anime Engine Studio: SFX, BGM, DSP por personagem, lip-sync e TTS plugável ou SAPI do Windows."
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
 
 [dependencies]
 anime-core = { path = "../anime-core" }

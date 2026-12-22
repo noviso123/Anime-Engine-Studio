@@ -2,6 +2,10 @@
 name = "anime-core"
 version.workspace = true
 edition.workspace = true
+description = "Base matemática e de simulação 2D do Anime Engine Studio: vetores, cores, easing, molas, Verlet, IK e visemas."
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
 
 [dependencies]
 serde.workspace = true

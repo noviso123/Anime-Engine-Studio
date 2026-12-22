@@ -5,6 +5,7 @@ members = [
     "crates/anime-rig",
     "crates/anime-fx",
     "crates/anime-audio",
+    "crates/anime-catalog",
     "crates/anime-render",
     "crates/anime-studio",
 ]
@@ -12,6 +13,9 @@ members = [
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
+authors = ["Jhonatan Satiro"]
+repository = "https://github.com/noviso123/Anime-Engine-Studio"
 
 [workspace.dependencies]
 serde = { version = "1.0", features = ["derive"] }

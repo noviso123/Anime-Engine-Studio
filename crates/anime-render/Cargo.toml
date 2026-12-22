@@ -2,12 +2,17 @@
 name = "anime-render"
 version.workspace = true
 edition.workspace = true
+description = "Pipeline de roteiro JSON/TOML para MP4 do Anime Engine Studio, com simulação reutilizável e presets de catálogo."
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
 
 [dependencies]
 anime-core = { path = "../anime-core" }
 anime-rig = { path = "../anime-rig" }
 anime-fx = { path = "../anime-fx" }
 anime-audio = { path = "../anime-audio" }
+anime-catalog = { path = "../anime-catalog" }
 tiny-skia.workspace = true
 serde.workspace = true
 serde_json.workspace = true

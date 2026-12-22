@@ -52,8 +52,8 @@
     }
   ],
   "events": [
-    { "time": 0.1, "actor": "sora", "action": "PowerUp", "move_vx": 0.0,    "say": "O torneio comeca agora!", "wav_path": "voices/kaito.wav",  "sfx": "PowerAura",   "speed_lines": 0.55, "camera": "CloseUp" },
-    { "time": 2.0, "actor": "kira", "action": "Wave",    "move_vx": 0.0,    "say": "Nao me subestime!",      "wav_path": "voices/sakura.wav", "sfx": "Whoosh",      "camera": "CloseUp" },
+    { "time": 0.1, "actor": "sora", "action": "PowerUp", "move_vx": 0.0,    "say": "O torneio começa agora!", "wav_path": "voices/kaito.wav",  "sfx": "PowerAura",   "speed_lines": 0.55, "camera": "CloseUp" },
+    { "time": 2.0, "actor": "kira", "action": "Wave",    "move_vx": 0.0,    "say": "Não me subestime!",      "wav_path": "voices/sakura.wav", "sfx": "Whoosh",      "camera": "CloseUp" },
     { "time": 3.8, "actor": "vex",  "action": "Crouch",  "move_vx": 0.0,    "say": "Fique tranquilo.",       "wav_path": "voices/ren.wav",    "sfx": "PowerAura",   "camera": "Wide" },
     { "time": 5.0, "actor": "sora", "action": "Run",     "move_vx": 360.0,  "sfx": "Whoosh",    "speed_lines": 0.9,  "camera": "Wide" },
     { "time": 6.1, "actor": "sora", "action": "Punch",   "move_vx": 80.0,   "sfx": "PunchImpact","impact_flash": 0.85,"speed_lines": 1.0, "camera": "ImpactZoom" },

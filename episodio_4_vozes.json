@@ -69,9 +69,9 @@
   "events": [
     { "time": 0.2, "actor": "kaito",  "action": "PowerUp", "move_vx": 0.0,    "say": "Chegou a nossa hora!", "wav_path": "voices/kaito.wav",  "sfx": "PowerAura", "speed_lines": 0.55, "camera": "CloseUp" },
     { "time": 2.9, "actor": "ren",    "action": "Walk",    "move_vx": -75.0,  "say": "Fique tranquilo.",     "wav_path": "voices/ren.wav",    "sfx": "Footstep",  "camera": "CloseUp" },
-    { "time": 5.4, "actor": "sakura", "action": "PowerUp", "move_vx": 0.0,    "say": "Nao me subestime!",    "wav_path": "voices/sakura.wav", "sfx": "PowerAura", "speed_lines": 0.65, "camera": "CloseUp" },
+    { "time": 5.4, "actor": "sakura", "action": "PowerUp", "move_vx": 0.0,    "say": "Não me subestime!",    "wav_path": "voices/sakura.wav", "sfx": "PowerAura", "speed_lines": 0.65, "camera": "CloseUp" },
     { "time": 7.5, "actor": "sakura", "action": "Kick",    "move_vx": 120.0,  "sfx": "PunchImpact", "impact_flash": 0.85, "speed_lines": 1.0, "camera": "ImpactZoom" },
-    { "time": 8.3, "actor": "hina",   "action": "Jump",    "move_vx": 0.0,    "say": "Que energia incrivel!","wav_path": "voices/hina.wav",   "sfx": "Whoosh",    "camera": "Wide" },
+    { "time": 8.3, "actor": "hina",   "action": "Jump",    "move_vx": 0.0,    "say": "Que energia incrível!","wav_path": "voices/hina.wav",   "sfx": "Whoosh",    "camera": "Wide" },
     { "time": 9.8, "actor": "kaito",  "action": "Run",     "move_vx": 220.0,  "sfx": "Explosion", "speed_lines": 0.8, "camera": "Wide" }
   ]
 }

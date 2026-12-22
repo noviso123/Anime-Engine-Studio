@@ -38,7 +38,7 @@
   ],
   "events": [
     { "time": 0.1, "actor": "akira", "action": "Sit",     "move_vx": 0.0,    "say": "Chegou a hora.",             "wav_path": "voices/kaito.wav",  "sfx": "PowerAura",   "camera": "CloseUp" },
-    { "time": 1.4, "actor": "ryu",   "action": "Wave",    "move_vx": 0.0,    "say": "Mostre do que e capaz!",     "wav_path": "voices/ren.wav",    "sfx": "Whoosh",      "camera": "CloseUp" },
+    { "time": 1.4, "actor": "ryu",   "action": "Wave",    "move_vx": 0.0,    "say": "Mostre do que é capaz!",     "wav_path": "voices/ren.wav",    "sfx": "Whoosh",      "camera": "CloseUp" },
     { "time": 2.6, "actor": "akira", "action": "Crouch",  "move_vx": 0.0,    "sfx": "PowerAura", "speed_lines": 0.55, "camera": "Wide" },
     { "time": 3.3, "actor": "akira", "action": "Run",     "move_vx": 390.0,  "sfx": "Whoosh",    "speed_lines": 0.9,  "camera": "Wide" },
     { "time": 4.2, "actor": "ryu",   "action": "PowerUp", "move_vx": 0.0,    "sfx": "PowerAura", "speed_lines": 0.75, "camera": "CloseUp" },

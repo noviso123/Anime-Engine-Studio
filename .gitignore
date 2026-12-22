@@ -2,3 +2,10 @@
 /_anime_tmp/
 *.tmp
 *.log
+
+# Modelos de voz de terceiros (Piper etc.) ficam fora do repo:
+# cada voz tem licença própria e dezenas de MB.
+*.onnx
+*.onnx.json
+/piper-voices/
+/voices-piper/

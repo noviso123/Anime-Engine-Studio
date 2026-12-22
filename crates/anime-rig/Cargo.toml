@@ -2,6 +2,10 @@
 name = "anime-rig"
 version.workspace = true
 edition.workspace = true
+description = "Esqueleto articulado procedural do Anime Engine Studio: 12 ações anatômicas, gravidade, squash and stretch e piscada."
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
 
 [dependencies]
 anime-core = { path = "../anime-core" }

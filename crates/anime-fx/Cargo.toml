@@ -2,6 +2,10 @@
 name = "anime-fx"
 version.workspace = true
 edition.workspace = true
+description = "Renderizador vetorial cel-shaded do Anime Engine Studio: cenário urbano, partículas, câmeras, legenda com texto e sprites PNG."
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
 
 [dependencies]
 anime-core = { path = "../anime-core" }

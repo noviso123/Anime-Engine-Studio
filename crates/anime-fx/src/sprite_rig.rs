@@ -1,12 +1,15 @@
 use anime_core::Vec2;
 use anime_rig::CharacterState;
 use std::path::Path;
-use tiny_skia::{Pixmap, PixmapPaint, FilterQuality, Transform};
+use tiny_skia::{FilterQuality, Pixmap, PixmapPaint, Transform};
 
 /// Layered PNG cut-out rig (Spine / Live2D / Toon Boom style)
 /// driven directly by the Rust physics, IK, and Verlet skeleton.
 #[derive(Clone, Default)]
 pub struct SpriteRig {
+    /// Avisos de carregamento (arquivo presente mas PNG inválido).
+    /// Arquivo ausente é opcional e não gera aviso.
+    pub diagnostics: Vec<String>,
     pub full_body: Option<Pixmap>,
     pub pose_walk: Option<Pixmap>,
     pub pose_run: Option<Pixmap>,
@@ -28,16 +31,27 @@ impl SpriteRig {
     /// Load any available PNG layers from a character directory.
     /// Supports both intact `full_body.png` + optional `poses/pose_*.png` flipbook
     /// (automatic pose-switching per action) AND layered skeletal PNGs.
+    /// Arquivo ausente é opcional (silencioso); arquivo presente mas PNG
+    /// inválido entra em `diagnostics` com o caminho e o motivo.
     pub fn load_dir(dir: &Path) -> Self {
-        let load = |rel: &str| {
+        let mut diagnostics: Vec<String> = Vec::new();
+        let mut load = |rel: &str| {
             let p = dir.join(rel);
-            if p.exists() {
-                Pixmap::load_png(&p).ok()
-            } else {
-                None
+            if !p.exists() {
+                return None;
+            }
+            match Pixmap::load_png(&p) {
+                Ok(pixmap) => Some(pixmap),
+                Err(e) => {
+                    diagnostics.push(format!(
+                        "Sprite inválido ignorado: '{}' não é um PNG válido ({e})",
+                        p.display()
+                    ));
+                    None
+                }
             }
         };
-        Self {
+        let rig = Self {
             full_body: load("full_body.png"),
             pose_walk: load("poses/pose_walk.png"),
             pose_run: load("poses/pose_run.png"),
@@ -53,7 +67,9 @@ impl SpriteRig {
             leg_upper: load("leg_upper.png"),
             leg_lower: load("leg_lower.png"),
             boot: load("boot.png"),
-        }
+            diagnostics: Vec::new(),
+        };
+        Self { diagnostics, ..rig }
     }
 
     pub fn active_pose(&self, action: anime_rig::Action) -> Option<&Pixmap> {
@@ -70,18 +86,26 @@ impl SpriteRig {
         chosen.or(self.full_body.as_ref())
     }
 
+    /// Verdadeiro quando há algo desenhável como personagem: corpo
+    /// inteiro, qualquer pose ou qualquer parte em camadas. `boot.png`
+    /// SOZINHO não conta (senão o personagem some: o caminho sprite era
+    /// escolhido e nada era desenhado); a bota só entra como complemento
+    /// do modo em camadas.
     pub fn has_any(&self) -> bool {
         self.full_body.is_some()
             || self.pose_walk.is_some()
             || self.pose_run.is_some()
             || self.pose_jump.is_some()
+            || self.pose_punch.is_some()
+            || self.pose_kick.is_some()
+            || self.pose_dodge.is_some()
+            || self.pose_powerup.is_some()
             || self.head.is_some()
             || self.torso.is_some()
             || self.arm_upper.is_some()
             || self.arm_lower.is_some()
             || self.leg_upper.is_some()
             || self.leg_lower.is_some()
-            || self.boot.is_some()
     }
 }
 
@@ -144,11 +168,19 @@ pub fn draw_sprite_character(
         let ground_y = ch.ground_y + offset.y + 4.0;
         let height_above = (ch.ground_y - ch.pos.y).max(0.0);
         let shadow_factor = (1.0 - height_above / 360.0).clamp(0.32, 1.0);
-        if let Some(shadow_path) = tiny_skia::PathBuilder::from_circle(anchor.x, ground_y, 46.0 * shadow_factor) {
+        if let Some(shadow_path) =
+            tiny_skia::PathBuilder::from_circle(anchor.x, ground_y, 46.0 * shadow_factor)
+        {
             let mut sp = tiny_skia::Paint::default();
             sp.set_color_rgba8(10, 12, 22, (115.0 * shadow_factor) as u8);
             sp.anti_alias = true;
-            pixmap.fill_path(&shadow_path, &sp, tiny_skia::FillRule::Winding, Transform::identity(), None);
+            pixmap.fill_path(
+                &shadow_path,
+                &sp,
+                tiny_skia::FillRule::Winding,
+                Transform::identity(),
+                None,
+            );
         }
 
         // Rhythmic stride bob & breathing
@@ -161,12 +193,21 @@ pub fn draw_sprite_character(
         let lean_deg = match ch.action {
             anime_rig::Action::Run => 11.0 * ch.facing,
             anime_rig::Action::Punch => {
-                if ch.action_time < 0.14 { -8.0 * ch.facing } else { 13.0 * ch.facing }
+                if ch.action_time < 0.14 {
+                    -8.0 * ch.facing
+                } else {
+                    13.0 * ch.facing
+                }
             }
             anime_rig::Action::Kick => {
-                if ch.action_time < 0.15 { -6.0 * ch.facing } else { -12.0 * ch.facing }
+                if ch.action_time < 0.15 {
+                    -6.0 * ch.facing
+                } else {
+                    -12.0 * ch.facing
+                }
             }
             anime_rig::Action::HitReact => -14.0 * ch.facing,
+            anime_rig::Action::KnockedOut => -30.0 * ch.facing,
             anime_rig::Action::Dodge => -16.0 * ch.facing,
             _ => (p.torso_angle * 16.0).clamp(-10.0, 10.0),
         };
@@ -174,7 +215,10 @@ pub fn draw_sprite_character(
         // Subtle anime afterimage / motion smear ghost during fast actions
         if matches!(
             ch.action,
-            anime_rig::Action::Run | anime_rig::Action::Punch | anime_rig::Action::Kick | anime_rig::Action::Dodge
+            anime_rig::Action::Run
+                | anime_rig::Action::Punch
+                | anime_rig::Action::Kick
+                | anime_rig::Action::Dodge
         ) {
             let ghost_tf = Transform::from_translate(-bw * 0.5, -bh)
                 .post_scale(sx, sy)
@@ -218,7 +262,11 @@ pub fn draw_sprite_character(
             let v = 1.0 - (y0 as f32 / bh);
             // Smooth S-curve bend with natural head follow-through lag
             let bend_x = (v * v) * sway_amp * (t * 4.2 - v * 1.4).sin();
-            let chest_w = if v > 0.45 && v < 0.80 { 1.0 + breath_chest * ((v - 0.45) / 0.35 * std::f32::consts::PI).sin() } else { 1.0 };
+            let chest_w = if v > 0.45 && v < 0.80 {
+                1.0 + breath_chest * ((v - 0.45) / 0.35 * std::f32::consts::PI).sin()
+            } else {
+                1.0
+            };
 
             let dst_y = anchor.y + bob - (bh - y0 as f32) * sy;
             let src_rect = tiny_skia::IntRect::from_xywh(0, y0 as i32, body.width(), sh);
@@ -243,37 +291,171 @@ pub fn draw_sprite_character(
     let head = sc(p.head);
 
     if let Some(ref leg) = rig.leg_upper {
-        draw_sprite_bone(pixmap, leg, hip + Vec2::new(0.0, -8.0), sc(p.left_knee) + Vec2::new(0.0, 10.0), 1.18);
+        draw_sprite_bone(
+            pixmap,
+            leg,
+            hip + Vec2::new(0.0, -8.0),
+            sc(p.left_knee) + Vec2::new(0.0, 10.0),
+            1.18,
+        );
     }
     if let Some(ref shin) = rig.leg_lower {
-        draw_sprite_bone(pixmap, shin, sc(p.left_knee) + Vec2::new(0.0, -8.0), sc(p.left_foot) + Vec2::new(0.0, 6.0), 1.15);
+        draw_sprite_bone(
+            pixmap,
+            shin,
+            sc(p.left_knee) + Vec2::new(0.0, -8.0),
+            sc(p.left_foot) + Vec2::new(0.0, 6.0),
+            1.15,
+        );
     }
     if let Some(ref arm) = rig.arm_upper {
-        draw_sprite_bone(pixmap, arm, shoulder + Vec2::new(0.0, -6.0), sc(p.left_elbow) + Vec2::new(0.0, 8.0), 1.15);
+        draw_sprite_bone(
+            pixmap,
+            arm,
+            shoulder + Vec2::new(0.0, -6.0),
+            sc(p.left_elbow) + Vec2::new(0.0, 8.0),
+            1.15,
+        );
     }
     if let Some(ref fa) = rig.arm_lower {
-        draw_sprite_bone(pixmap, fa, sc(p.left_elbow) + Vec2::new(0.0, -6.0), sc(p.left_hand) + Vec2::new(0.0, 6.0), 1.12);
+        draw_sprite_bone(
+            pixmap,
+            fa,
+            sc(p.left_elbow) + Vec2::new(0.0, -6.0),
+            sc(p.left_hand) + Vec2::new(0.0, 6.0),
+            1.12,
+        );
     }
     if let Some(ref torso) = rig.torso {
         // Generous overlap top & bottom closes neck and waist gaps completely
-        draw_sprite_bone(pixmap, torso, shoulder + Vec2::new(0.0, -14.0), hip + Vec2::new(0.0, 18.0), 1.32);
+        draw_sprite_bone(
+            pixmap,
+            torso,
+            shoulder + Vec2::new(0.0, -14.0),
+            hip + Vec2::new(0.0, 18.0),
+            1.32,
+        );
     }
     if let Some(ref leg) = rig.leg_upper {
-        draw_sprite_bone(pixmap, leg, hip + Vec2::new(0.0, -8.0), sc(p.right_knee) + Vec2::new(0.0, 10.0), 1.18);
+        draw_sprite_bone(
+            pixmap,
+            leg,
+            hip + Vec2::new(0.0, -8.0),
+            sc(p.right_knee) + Vec2::new(0.0, 10.0),
+            1.18,
+        );
     }
     if let Some(ref shin) = rig.leg_lower {
-        draw_sprite_bone(pixmap, shin, sc(p.right_knee) + Vec2::new(0.0, -8.0), sc(p.right_foot) + Vec2::new(0.0, 6.0), 1.15);
+        draw_sprite_bone(
+            pixmap,
+            shin,
+            sc(p.right_knee) + Vec2::new(0.0, -8.0),
+            sc(p.right_foot) + Vec2::new(0.0, 6.0),
+            1.15,
+        );
     }
     if let Some(ref arm) = rig.arm_upper {
-        draw_sprite_bone(pixmap, arm, shoulder + Vec2::new(0.0, -6.0), sc(p.right_elbow) + Vec2::new(0.0, 8.0), 1.15);
+        draw_sprite_bone(
+            pixmap,
+            arm,
+            shoulder + Vec2::new(0.0, -6.0),
+            sc(p.right_elbow) + Vec2::new(0.0, 8.0),
+            1.15,
+        );
     }
     if let Some(ref fa) = rig.arm_lower {
-        draw_sprite_bone(pixmap, fa, sc(p.right_elbow) + Vec2::new(0.0, -6.0), sc(p.right_hand) + Vec2::new(0.0, 6.0), 1.12);
+        draw_sprite_bone(
+            pixmap,
+            fa,
+            sc(p.right_elbow) + Vec2::new(0.0, -6.0),
+            sc(p.right_hand) + Vec2::new(0.0, 6.0),
+            1.12,
+        );
     }
     if let Some(ref head_png) = rig.head {
         // Bottom extends down into collar/shoulders to seal neck seam
         let top = head + Vec2::new(0.0, -52.0);
         let bottom = shoulder + Vec2::new(0.0, 12.0);
         draw_sprite_bone(pixmap, head_png, top, bottom, 1.15);
+    }
+    if let Some(ref boot) = rig.boot {
+        // Bota nos dois pés (complemento do modo em camadas).
+        for foot in [sc(p.left_foot), sc(p.right_foot)] {
+            draw_sprite_bone(
+                pixmap,
+                boot,
+                foot + Vec2::new(0.0, -16.0),
+                foot + Vec2::new(10.0 * ch.facing, 4.0),
+                1.0,
+            );
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn temp_dir(name: &str) -> std::path::PathBuf {
+        let dir = std::env::temp_dir().join(format!(
+            "anime-fx-sprite-test-{}-{}",
+            std::process::id(),
+            name
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(dir.join("poses")).unwrap();
+        dir
+    }
+
+    fn save_png(path: &Path) {
+        let mut pixmap = Pixmap::new(8, 8).unwrap();
+        pixmap.fill(tiny_skia::Color::from_rgba8(200, 40, 40, 255));
+        pixmap.save_png(path).unwrap();
+    }
+
+    #[test]
+    fn test_has_any_includes_all_poses_and_boot_alone_does_not_hide() {
+        // Só pose de soco: antes o has_any ignorava e caía no vetor.
+        let dir = temp_dir("punch");
+        save_png(&dir.join("poses/pose_punch.png"));
+        let rig = SpriteRig::load_dir(&dir);
+        assert!(rig.pose_punch.is_some());
+        assert!(
+            rig.has_any(),
+            "pose de soco deveria contar como rig utilizável"
+        );
+        assert!(rig.diagnostics.is_empty());
+
+        // Só boot.png: NÃO é rig utilizável (personagem vetorial aparece).
+        let dir = temp_dir("boot");
+        save_png(&dir.join("boot.png"));
+        let rig = SpriteRig::load_dir(&dir);
+        assert!(rig.boot.is_some());
+        assert!(
+            !rig.has_any(),
+            "boot sozinho não pode esconder o personagem"
+        );
+
+        // Diretório vazio: sem rig e sem diagnóstico (ausente é opcional).
+        let dir = temp_dir("empty");
+        let rig = SpriteRig::load_dir(&dir);
+        assert!(!rig.has_any());
+        assert!(rig.diagnostics.is_empty());
+    }
+
+    #[test]
+    fn test_invalid_png_reports_diagnostic() {
+        let dir = temp_dir("invalid");
+        std::fs::write(dir.join("full_body.png"), b"isto nao e um png").unwrap();
+        save_png(&dir.join("head.png"));
+        let rig = SpriteRig::load_dir(&dir);
+        assert!(rig.full_body.is_none());
+        assert!(rig.head.is_some());
+        assert_eq!(rig.diagnostics.len(), 1);
+        assert!(
+            rig.diagnostics[0].contains("full_body.png"),
+            "diagnóstico deveria nomear o arquivo: {}",
+            rig.diagnostics[0]
+        );
     }
 }

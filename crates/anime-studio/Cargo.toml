@@ -2,12 +2,17 @@
 name = "anime-studio"
 version.workspace = true
 edition.workspace = true
+description = "CLI e estúdio desktop (egui) do Anime Engine Studio: render, catálogos e editor de episódios com preview da timeline."
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
 
 [dependencies]
 anime-core = { path = "../anime-core" }
 anime-rig = { path = "../anime-rig" }
 anime-fx = { path = "../anime-fx" }
 anime-audio = { path = "../anime-audio" }
+anime-catalog = { path = "../anime-catalog" }
 anime-render = { path = "../anime-render" }
 clap.workspace = true
 eframe.workspace = true
