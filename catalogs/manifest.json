@@ -1,0 +1,1187 @@
+{
+  "generated_by": "anime-studio catalog index",
+  "categories": 49,
+  "files": 70,
+  "official_presets": 5935001,
+  "total_records_all_files": 6039201,
+  "total_bytes": 414237656,
+  "entries": [
+    {
+      "category": "actions",
+      "file": "actions_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7960417,
+      "fields": [
+        "cat",
+        "d",
+        "dmg",
+        "ea",
+        "id"
+      ]
+    },
+    {
+      "category": "actions",
+      "file": "actions_1200.json",
+      "tier": "1200",
+      "official": false,
+      "records": 1200,
+      "bytes": 175016,
+      "fields": [
+        "category",
+        "damage",
+        "duration_sec",
+        "engine_action",
+        "id",
+        "name",
+        "stamina_cost"
+      ]
+    },
+    {
+      "category": "airplanes",
+      "file": "airplanes_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7064121,
+      "fields": [
+        "c",
+        "id",
+        "sp",
+        "t"
+      ]
+    },
+    {
+      "category": "animations",
+      "file": "animations_10000.json",
+      "tier": "10000",
+      "official": false,
+      "records": 10000,
+      "bytes": 1912763,
+      "fields": [
+        "base_action",
+        "duration_sec",
+        "easing",
+        "id",
+        "knockback_x",
+        "knockback_y",
+        "name",
+        "speed_mult",
+        "variant"
+      ]
+    },
+    {
+      "category": "animations",
+      "file": "animations_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 8607102,
+      "fields": [
+        "act",
+        "d",
+        "id",
+        "kb",
+        "sp",
+        "v"
+      ]
+    },
+    {
+      "category": "animations",
+      "file": "animations_2000.json",
+      "tier": "2000",
+      "official": false,
+      "records": 2000,
+      "bytes": 630322,
+      "fields": [
+        "base_action",
+        "camera_hint",
+        "duration_sec",
+        "easing",
+        "id",
+        "intensity",
+        "knockback_x",
+        "knockback_y",
+        "name",
+        "speed_mult",
+        "variant"
+      ]
+    },
+    {
+      "category": "animations",
+      "file": "animations_500.json",
+      "tier": "500",
+      "official": false,
+      "records": 500,
+      "bytes": 93302,
+      "fields": [
+        "action",
+        "camera",
+        "id",
+        "impact_flash",
+        "move_vx",
+        "speed_lines"
+      ]
+    },
+    {
+      "category": "animations",
+      "file": "animations_5000.json",
+      "tier": "5000",
+      "official": false,
+      "records": 5000,
+      "bytes": 1150147,
+      "fields": [
+        "base_action",
+        "camera_hint",
+        "duration_sec",
+        "easing",
+        "id",
+        "intensity",
+        "knockback_x",
+        "knockback_y",
+        "name",
+        "speed_mult",
+        "variant"
+      ]
+    },
+    {
+      "category": "animations",
+      "file": "animations_800.json",
+      "tier": "800",
+      "official": false,
+      "records": 800,
+      "bytes": 149383,
+      "fields": [
+        "action",
+        "camera",
+        "id",
+        "impact_flash",
+        "move_vx",
+        "speed_lines"
+      ]
+    },
+    {
+      "category": "bgm",
+      "file": "bgm_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7624221,
+      "fields": [
+        "bpm",
+        "en",
+        "id",
+        "k",
+        "m"
+      ]
+    },
+    {
+      "category": "buildings",
+      "file": "buildings_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 5688066,
+      "fields": [
+        "h",
+        "id",
+        "t",
+        "w"
+      ]
+    },
+    {
+      "category": "buses",
+      "file": "buses_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7000001,
+      "fields": [
+        "c",
+        "id",
+        "st",
+        "t"
+      ]
+    },
+    {
+      "category": "cameras",
+      "file": "cameras_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7393751,
+      "fields": [
+        "d",
+        "id",
+        "m",
+        "sh",
+        "z"
+      ]
+    },
+    {
+      "category": "cars",
+      "file": "cars_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 8114583,
+      "fields": [
+        "c",
+        "id",
+        "sp",
+        "t",
+        "yr"
+      ]
+    },
+    {
+      "category": "character_voice_lock",
+      "file": "character_voice_lock.json",
+      "tier": null,
+      "official": true,
+      "records": 1,
+      "bytes": 2500001,
+      "fields": [
+        "c000001",
+        "c000002",
+        "c000003",
+        "c000004",
+        "c000005",
+        "c000006",
+        "c000007",
+        "c000008",
+        "c000009",
+        "c000010",
+        "c000011",
+        "c000012",
+        "c000013",
+        "c000014",
+        "c000015",
+        "c000016",
+        "c000017",
+        "c000018",
+        "c000019",
+        "c000020",
+        "c000021",
+        "c000022",
+        "c000023",
+        "c000024"
+      ]
+    },
+    {
+      "category": "characters",
+      "file": "characters_10000.json",
+      "tier": "10000",
+      "official": false,
+      "records": 10000,
+      "bytes": 2938250,
+      "fields": [
+        "aura_color",
+        "element",
+        "gender",
+        "hair_color",
+        "height_scale",
+        "id",
+        "name",
+        "outfit_primary",
+        "role",
+        "skin_color",
+        "speed",
+        "style",
+        "voice_id",
+        "weapon"
+      ]
+    },
+    {
+      "category": "characters",
+      "file": "characters_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 20643250,
+      "fields": [
+        "el",
+        "g",
+        "hc",
+        "hs",
+        "id",
+        "n",
+        "oc",
+        "r",
+        "v",
+        "voice_id",
+        "voice_locked"
+      ]
+    },
+    {
+      "category": "characters",
+      "file": "characters_2000.json",
+      "tier": "2000",
+      "official": false,
+      "records": 2000,
+      "bytes": 865196,
+      "fields": [
+        "aura_color",
+        "element",
+        "gender",
+        "hair_color",
+        "height_scale",
+        "id",
+        "name",
+        "outfit_primary",
+        "outfit_secondary",
+        "role",
+        "skin_color",
+        "speed",
+        "style",
+        "voice_id",
+        "weapon"
+      ]
+    },
+    {
+      "category": "characters",
+      "file": "characters_500.json",
+      "tier": "500",
+      "official": false,
+      "records": 500,
+      "bytes": 420766,
+      "fields": [
+        "aura_color",
+        "hair_color",
+        "has_cape",
+        "height_scale",
+        "id",
+        "name",
+        "primary_color",
+        "secondary_color",
+        "style",
+        "voice_id"
+      ]
+    },
+    {
+      "category": "characters",
+      "file": "characters_5000.json",
+      "tier": "5000",
+      "official": false,
+      "records": 5000,
+      "bytes": 1603329,
+      "fields": [
+        "aura_color",
+        "element",
+        "gender",
+        "hair_color",
+        "height_scale",
+        "id",
+        "name",
+        "outfit_primary",
+        "outfit_secondary",
+        "role",
+        "skin_color",
+        "speed",
+        "style",
+        "voice_id",
+        "weapon"
+      ]
+    },
+    {
+      "category": "creatures",
+      "file": "creatures_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6125003,
+      "fields": [
+        "hp",
+        "id",
+        "sc",
+        "t"
+      ]
+    },
+    {
+      "category": "destruction_physics",
+      "file": "destruction_physics_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 8265782,
+      "fields": [
+        "deb",
+        "f",
+        "id",
+        "sh",
+        "t"
+      ]
+    },
+    {
+      "category": "dialogues",
+      "file": "dialogues_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 9826396,
+      "fields": [
+        "c",
+        "id",
+        "txt"
+      ]
+    },
+    {
+      "category": "disasters",
+      "file": "disasters_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7683583,
+      "fields": [
+        "d",
+        "id",
+        "in",
+        "t",
+        "wd"
+      ]
+    },
+    {
+      "category": "expressions",
+      "file": "expressions_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6558334,
+      "fields": [
+        "bl",
+        "e",
+        "id",
+        "in"
+      ]
+    },
+    {
+      "category": "hairstyles",
+      "file": "hairstyles_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6864582,
+      "fields": [
+        "c",
+        "id",
+        "ln",
+        "t"
+      ]
+    },
+    {
+      "category": "hud",
+      "file": "hud_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7268751,
+      "fields": [
+        "c",
+        "id",
+        "op",
+        "t"
+      ]
+    },
+    {
+      "category": "items",
+      "file": "items_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6769826,
+      "fields": [
+        "id",
+        "rar",
+        "t",
+        "v"
+      ]
+    },
+    {
+      "category": "lighting",
+      "file": "lighting_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 8220071,
+      "fields": [
+        "ang",
+        "c",
+        "id",
+        "in",
+        "t"
+      ]
+    },
+    {
+      "category": "motorcycles",
+      "file": "motorcycles_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6883801,
+      "fields": [
+        "c",
+        "cc",
+        "id",
+        "t"
+      ]
+    },
+    {
+      "category": "moves",
+      "file": "moves_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 9963367,
+      "fields": [
+        "d",
+        "dmg",
+        "el",
+        "hs",
+        "id",
+        "kb",
+        "t"
+      ]
+    },
+    {
+      "category": "outfits",
+      "file": "outfits_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 9662501,
+      "fields": [
+        "acc",
+        "c1",
+        "c2",
+        "id",
+        "t"
+      ]
+    },
+    {
+      "category": "particles",
+      "file": "particles_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7951196,
+      "fields": [
+        "c",
+        "cnt",
+        "id",
+        "sp",
+        "t"
+      ]
+    },
+    {
+      "category": "physics",
+      "file": "physics_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 12385690,
+      "fields": [
+        "a",
+        "g",
+        "hs",
+        "id",
+        "m",
+        "o",
+        "s",
+        "vx",
+        "vy"
+      ]
+    },
+    {
+      "category": "physics_situations",
+      "file": "physics_situations_30000.json",
+      "tier": "30000",
+      "official": false,
+      "records": 30000,
+      "bytes": 7482403,
+      "fields": [
+        "action",
+        "camera_shake",
+        "friction",
+        "gravity",
+        "hitstop_frames",
+        "id",
+        "impact_flash",
+        "mass_kg",
+        "outcome",
+        "ragdoll_torque",
+        "restitution",
+        "surface",
+        "vx",
+        "vy"
+      ]
+    },
+    {
+      "category": "physics_situations",
+      "file": "physics_situations_60000.json",
+      "tier": "60000",
+      "official": true,
+      "records": 60000,
+      "bytes": 12426452,
+      "fields": [
+        "action",
+        "camera_shake",
+        "friction",
+        "gravity",
+        "hitstop_frames",
+        "id",
+        "mass_kg",
+        "outcome",
+        "restitution",
+        "surface",
+        "vx",
+        "vy"
+      ]
+    },
+    {
+      "category": "places_urban",
+      "file": "places_urban_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6372495,
+      "fields": [
+        "cr",
+        "id",
+        "sz",
+        "t"
+      ]
+    },
+    {
+      "category": "poses",
+      "file": "poses_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6662500,
+      "fields": [
+        "ang",
+        "id",
+        "sc",
+        "t"
+      ]
+    },
+    {
+      "category": "powers",
+      "file": "powers_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7997924,
+      "fields": [
+        "cd",
+        "cost",
+        "el",
+        "id",
+        "t"
+      ]
+    },
+    {
+      "category": "props",
+      "file": "props_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6462497,
+      "fields": [
+        "dst",
+        "id",
+        "sc",
+        "t"
+      ]
+    },
+    {
+      "category": "reactions",
+      "file": "reactions_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 8081228,
+      "fields": [
+        "hs",
+        "id",
+        "sh",
+        "sv",
+        "t"
+      ]
+    },
+    {
+      "category": "reactions",
+      "file": "reactions_1200.json",
+      "tier": "1200",
+      "official": false,
+      "records": 1200,
+      "bytes": 231275,
+      "fields": [
+        "camera_shake",
+        "hitstop_frames",
+        "id",
+        "impact_flash",
+        "knockback_mult",
+        "name",
+        "recovery_sec",
+        "severity",
+        "type"
+      ]
+    },
+    {
+      "category": "scenarios",
+      "file": "scenarios_10000.json",
+      "tier": "10000",
+      "official": false,
+      "records": 10000,
+      "bytes": 2095779,
+      "fields": [
+        "biome",
+        "fog_density",
+        "ground_y_ratio",
+        "id",
+        "name",
+        "parallax_layers",
+        "time_of_day",
+        "weather"
+      ]
+    },
+    {
+      "category": "scenarios",
+      "file": "scenarios_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 9762151,
+      "fields": [
+        "b",
+        "fog",
+        "gy",
+        "id",
+        "t",
+        "w"
+      ]
+    },
+    {
+      "category": "scenarios",
+      "file": "scenarios_2000.json",
+      "tier": "2000",
+      "official": false,
+      "records": 2000,
+      "bytes": 772272,
+      "fields": [
+        "biome",
+        "ember_intensity",
+        "fog_density",
+        "ground_y_ratio",
+        "id",
+        "name",
+        "parallax_layers",
+        "rain_intensity",
+        "sky_bottom",
+        "sky_top",
+        "time_of_day",
+        "weather"
+      ]
+    },
+    {
+      "category": "scenarios",
+      "file": "scenarios_300.json",
+      "tier": "300",
+      "official": false,
+      "records": 300,
+      "bytes": 187965,
+      "fields": [
+        "embers",
+        "ground_color",
+        "id",
+        "rain",
+        "sky_bottom",
+        "sky_top",
+        "stars",
+        "theme",
+        "time_of_day"
+      ]
+    },
+    {
+      "category": "scenarios",
+      "file": "scenarios_5000.json",
+      "tier": "5000",
+      "official": false,
+      "records": 5000,
+      "bytes": 1468997,
+      "fields": [
+        "biome",
+        "ember_intensity",
+        "fog_density",
+        "ground_y_ratio",
+        "id",
+        "name",
+        "parallax_layers",
+        "rain_intensity",
+        "sky_bottom",
+        "sky_top",
+        "time_of_day",
+        "weather"
+      ]
+    },
+    {
+      "category": "seasons",
+      "file": "seasons_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6631251,
+      "fields": [
+        "fo",
+        "id",
+        "s",
+        "wd"
+      ]
+    },
+    {
+      "category": "sfx",
+      "file": "sfx_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7525367,
+      "fields": [
+        "d",
+        "hz",
+        "id",
+        "t",
+        "vol"
+      ]
+    },
+    {
+      "category": "shaders",
+      "file": "shaders_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7312501,
+      "fields": [
+        "c",
+        "id",
+        "in",
+        "t"
+      ]
+    },
+    {
+      "category": "skate_sports",
+      "file": "skate_sports_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6912501,
+      "fields": [
+        "c",
+        "id",
+        "sp",
+        "t"
+      ]
+    },
+    {
+      "category": "skies",
+      "file": "skies_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6336359,
+      "fields": [
+        "cl",
+        "id",
+        "st",
+        "t"
+      ]
+    },
+    {
+      "category": "storyboards",
+      "file": "storyboards_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 8430001,
+      "fields": [
+        "c",
+        "d",
+        "id",
+        "s",
+        "t"
+      ]
+    },
+    {
+      "category": "subtitles",
+      "file": "subtitles_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7062501,
+      "fields": [
+        "id",
+        "pos",
+        "st",
+        "sz"
+      ]
+    },
+    {
+      "category": "surfaces",
+      "file": "surfaces_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 8104582,
+      "fields": [
+        "fr",
+        "id",
+        "m",
+        "re",
+        "st"
+      ]
+    },
+    {
+      "category": "surfaces",
+      "file": "surfaces_1200.json",
+      "tier": "1200",
+      "official": false,
+      "records": 1200,
+      "bytes": 198543,
+      "fields": [
+        "dust_amount",
+        "footstep_volume",
+        "friction",
+        "id",
+        "material",
+        "name",
+        "restitution",
+        "state"
+      ]
+    },
+    {
+      "category": "temperatures",
+      "file": "temperatures_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 5863869,
+      "fields": [
+        "c",
+        "hu",
+        "id",
+        "z"
+      ]
+    },
+    {
+      "category": "time_of_day",
+      "file": "time_of_day_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7342308,
+      "fields": [
+        "br",
+        "hr",
+        "id",
+        "mn",
+        "t"
+      ]
+    },
+    {
+      "category": "transitions",
+      "file": "transitions_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 5235426,
+      "fields": [
+        "d",
+        "id",
+        "t"
+      ]
+    },
+    {
+      "category": "trucks",
+      "file": "trucks_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7762501,
+      "fields": [
+        "ax",
+        "c",
+        "id",
+        "ld",
+        "t"
+      ]
+    },
+    {
+      "category": "vehicle_sounds",
+      "file": "vehicle_sounds_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7867365,
+      "fields": [
+        "d",
+        "hz",
+        "id",
+        "t",
+        "vol"
+      ]
+    },
+    {
+      "category": "vehicles",
+      "file": "vehicles_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6644042,
+      "fields": [
+        "c",
+        "id",
+        "sp",
+        "t"
+      ]
+    },
+    {
+      "category": "vfx",
+      "file": "vfx_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 9045832,
+      "fields": [
+        "c",
+        "d",
+        "id",
+        "op",
+        "sz",
+        "t"
+      ]
+    },
+    {
+      "category": "voices",
+      "file": "voices_10000.json",
+      "tier": "10000",
+      "official": false,
+      "records": 10000,
+      "bytes": 2025122,
+      "fields": [
+        "category",
+        "dsp_drive",
+        "dsp_echo",
+        "dsp_gain",
+        "dsp_pitch_shift",
+        "edge_voice",
+        "emotion",
+        "id",
+        "pitch_hz",
+        "rate_pct"
+      ]
+    },
+    {
+      "category": "voices",
+      "file": "voices_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 10775054,
+      "fields": [
+        "c",
+        "e",
+        "ev",
+        "id",
+        "pt",
+        "rt"
+      ]
+    },
+    {
+      "category": "voices",
+      "file": "voices_2000.json",
+      "tier": "2000",
+      "official": false,
+      "records": 2000,
+      "bytes": 644243,
+      "fields": [
+        "category",
+        "dsp_drive",
+        "dsp_echo",
+        "dsp_gain",
+        "dsp_pitch_shift",
+        "edge_voice",
+        "emotion",
+        "id",
+        "name",
+        "pitch_hz",
+        "rate_pct"
+      ]
+    },
+    {
+      "category": "voices",
+      "file": "voices_500.json",
+      "tier": "500",
+      "official": false,
+      "records": 500,
+      "bytes": 207362,
+      "fields": [
+        "category",
+        "dsp",
+        "edge_voice",
+        "id",
+        "pitch",
+        "rate"
+      ]
+    },
+    {
+      "category": "voices",
+      "file": "voices_5000.json",
+      "tier": "5000",
+      "official": false,
+      "records": 5000,
+      "bytes": 1189353,
+      "fields": [
+        "category",
+        "dsp_drive",
+        "dsp_echo",
+        "dsp_gain",
+        "dsp_pitch_shift",
+        "edge_voice",
+        "emotion",
+        "id",
+        "name",
+        "pitch_hz",
+        "rate_pct"
+      ]
+    },
+    {
+      "category": "weapons",
+      "file": "weapons_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 7799272,
+      "fields": [
+        "dmg",
+        "el",
+        "id",
+        "rg",
+        "t"
+      ]
+    },
+    {
+      "category": "weather",
+      "file": "weather_100k.json",
+      "tier": "100k",
+      "official": true,
+      "records": 125000,
+      "bytes": 6355493,
+      "fields": [
+        "id",
+        "in",
+        "t",
+        "wd"
+      ]
+    }
+  ]
+}
