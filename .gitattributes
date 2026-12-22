@@ -1,0 +1,15 @@
+# Texto sempre com LF, independente do sistema operacional.
+* text=auto eol=lf
+
+# Binários: sem conversão de fim de linha e sem diff textual.
+*.mp4 binary
+*.wav binary
+*.onnx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Catálogos gigantes em linha única: são JSON de verdade, mas diff
+# textual deles é ilegível e pesado. -diff evita o diff gigante no
+# GitHub/Git; linguist-generated tira das estatísticas de linguagem.
+catalogs/*.json text eol=lf -diff linguist-generated=true
