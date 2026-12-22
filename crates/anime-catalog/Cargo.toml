@@ -1,0 +1,13 @@
+[package]
+name = "anime-catalog"
+version.workspace = true
+edition.workspace = true
+description = "Acesso preguiçoso aos catálogos de presets do Anime Engine Studio, com manifest de contagens reais."
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
